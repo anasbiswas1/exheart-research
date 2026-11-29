@@ -1,0 +1,175 @@
+{
+ "HeartDiseaseorAttack": {
+  "candidates": [
+   "_MICHD"
+  ],
+  "stem_fallback": null,
+  "recode": "yes1_no2"
+ },
+ "HighBP": {
+  "candidates": [
+   "_RFHYPE6",
+   "_RFHYPE5"
+  ],
+  "stem_fallback": "_RFHYPE",
+  "recode": "no1_yes2"
+ },
+ "HighChol": {
+  "candidates": [
+   "TOLDHI3",
+   "TOLDHI2"
+  ],
+  "stem_fallback": "TOLDHI",
+  "recode": "yes1_no2"
+ },
+ "CholCheck": {
+  "candidates": [
+   "_CHOLCH3",
+   "_CHOLCH2",
+   "_CHOLCH1",
+   "_CHOLCHK"
+  ],
+  "stem_fallback": "_CHOLCH",
+  "recode": "cholcheck"
+ },
+ "BMI": {
+  "candidates": [
+   "_BMI5"
+  ],
+  "stem_fallback": null,
+  "recode": "bmi"
+ },
+ "Smoker": {
+  "candidates": [
+   "SMOKE100"
+  ],
+  "stem_fallback": null,
+  "recode": "yes1_no2"
+ },
+ "Stroke": {
+  "candidates": [
+   "CVDSTRK3"
+  ],
+  "stem_fallback": "CVDSTRK",
+  "recode": "yes1_no2"
+ },
+ "Diabetes": {
+  "candidates": [
+   "DIABETE4",
+   "DIABETE3"
+  ],
+  "stem_fallback": "DIABETE",
+  "recode": "diabetes"
+ },
+ "PhysActivity": {
+  "candidates": [
+   "_TOTINDA"
+  ],
+  "stem_fallback": null,
+  "recode": "yes1_no2"
+ },
+ "Fruits": {
+  "candidates": [
+   "_FRTLT1A",
+   "_FRTLT1"
+  ],
+  "stem_fallback": "_FRTLT1",
+  "recode": "yes1_no2"
+ },
+ "Veggies": {
+  "candidates": [
+   "_VEGLT1A",
+   "_VEGLT1"
+  ],
+  "stem_fallback": "_VEGLT1",
+  "recode": "yes1_no2"
+ },
+ "HvyAlcoholConsump": {
+  "candidates": [
+   "_RFDRHV9",
+   "_RFDRHV8",
+   "_RFDRHV7",
+   "_RFDRHV6",
+   "_RFDRHV5"
+  ],
+  "stem_fallback": "_RFDRHV",
+  "recode": "no1_yes2"
+ },
+ "AnyHealthcare": {
+  "candidates": [
+   "_HLTHPL1",
+   "_HLTHPLN",
+   "HLTHPLN1"
+  ],
+  "stem_fallback": null,
+  "recode": "yes1_no2"
+ },
+ "NoDocbcCost": {
+  "candidates": [
+   "MEDCOST1",
+   "MEDCOST"
+  ],
+  "stem_fallback": "MEDCOST",
+  "recode": "yes1_no2"
+ },
+ "GenHlth": {
+  "candidates": [
+   "GENHLTH"
+  ],
+  "stem_fallback": null,
+  "recode": "range_1_5"
+ },
+ "MentHlth": {
+  "candidates": [
+   "MENTHLTH"
+  ],
+  "stem_fallback": null,
+  "recode": "days"
+ },
+ "PhysHlth": {
+  "candidates": [
+   "PHYSHLTH"
+  ],
+  "stem_fallback": null,
+  "recode": "days"
+ },
+ "DiffWalk": {
+  "candidates": [
+   "DIFFWALK"
+  ],
+  "stem_fallback": null,
+  "recode": "yes1_no2"
+ },
+ "Sex": {
+  "candidates": [
+   "_SEX",
+   "SEXVAR",
+   "SEX1",
+   "SEX"
+  ],
+  "stem_fallback": null,
+  "recode": "sex"
+ },
+ "Age": {
+  "candidates": [
+   "_AGEG5YR"
+  ],
+  "stem_fallback": null,
+  "recode": "range_1_13"
+ },
+ "Education": {
+  "candidates": [
+   "EDUCA"
+  ],
+  "stem_fallback": null,
+  "recode": "range_1_6"
+ },
+ "Income": {
+  "candidates": [
+   "INCOME3",
+   "INCOME2"
+  ],
+  "stem_fallback": "INCOME",
+  "recode": "income"
+ }
+}
