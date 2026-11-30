@@ -1,0 +1,39 @@
+{
+ "C1_floorfix_floor_holds_without_outcome_change": true,
+ "C1_worst_miss_rate": 0.001,
+ "C1b_allowance_floor_holds_when_gamma_used_ge_gamma_true": true,
+ "C1b_worst_miss_rate": 0.0,
+ "C3_floor_holds_for_every_fill_in": true,
+ "C3_specificity_at_floor": {
+  "mild floor 0.75": {
+   "median": 0.7589,
+   "multiple": 0.7497,
+   "poor": 0.7465
+  },
+  "mild floor 0.80": {
+   "median": 0.6996,
+   "multiple": 0.7002,
+   "poor": 0.6949
+  },
+  "none floor 0.75": {
+   "median": 0.7292,
+   "multiple": 0.7257,
+   "poor": 0.7232
+  },
+  "none floor 0.80": {
+   "median": 0.6873,
+   "multiple": 0.6797,
+   "poor": 0.6746
+  },
+  "strong floor 0.75": {
+   "median": 0.7107,
+   "multiple": 0.7126,
+   "poor": 0.7102
+  },
+  "strong floor 0.80": {
+   "median": 0.6303,
+   "multiple": 0.6277,
+   "poor": 0.6305
+  }
+ }
+}

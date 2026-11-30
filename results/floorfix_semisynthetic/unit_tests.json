@@ -1,0 +1,16 @@
+{
+ "rank_k_matches_definition": true,
+ "allowance_monotone": true,
+ "no_shift_miss_rate": 0.045,
+ "covariate_shift_miss_rate": 0.0,
+ "unweighted_under_downward_shift_miss_rate": 1.0,
+ "outcome_change_gamma1.5_miss_rate_by_gamma_used": {
+  "1.0": 1.0,
+  "1.25": 0.018,
+  "1.5": 0.0,
+  "2.0": 0.0
+ },
+ "conformal_mean_sensitivity": 0.7503019986059689,
+ "helpers_ok": true,
+ "seconds": 2.7
+}
