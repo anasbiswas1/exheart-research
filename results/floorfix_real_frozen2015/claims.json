@@ -1,0 +1,41 @@
+{
+ "C2a_fixed_threshold_misses_floor_in_every_even_year": false,
+ "C2b_floorfix_or_learned_allowance_meets_floor_in_every_target": false,
+ "C2b_failures": [
+  [
+   2020,
+   "poor",
+   0.8
+  ]
+ ],
+ "C2c_floorfix_meets_floor_count": "29 of 30",
+ "C2d_learned_allowance_meets_floor_count": "29 of 30",
+ "C2e_floorfix_half_source_worst_miss_rate": 0.012,
+ "C2f_learned_allowance_half_source_worst_miss_rate": 0.012,
+ "C4_sensitivity_gain_from_weights_by_year": {
+  "2016": 0.0089,
+  "2018": 0.0046,
+  "2020": 0.0234,
+  "2022": 0.0163,
+  "2024": 0.0049
+ },
+ "domain_auc_by_year": {
+  "2016": 0.551,
+  "2017": 0.531,
+  "2018": 0.572,
+  "2019": 0.572,
+  "2020": 0.619,
+  "2021": 0.622,
+  "2022": 0.647,
+  "2023": 0.66,
+  "2024": 0.677
+ },
+ "specificity_below_reference_mean": {
+  "P5_floorfix": 0.0118,
+  "P6_floorfix_learned_gamma": 0.0118
+ },
+ "sensitivity_above_floor_mean": {
+  "P5_floorfix": 0.0131,
+  "P6_floorfix_learned_gamma": 0.0131
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "reproduction_gate_passed": true,
+ "notebook19_check": {
+  "median": {
+   "notebook19": 0.5321206441168953,
+   "here": 0.5321206441168953
+  },
+  "multiple": {
+   "notebook19": 0.7362613955866064,
+   "here": 0.7362613955866064
+  }
+ },
+ "claims": {
+  "C2a_fixed_threshold_misses_floor_in_every_even_year": false,
+  "C2b_floorfix_or_learned_allowance_meets_floor_in_every_target": false,
+  "C2b_failures": [
+   [
+    2020,
+    "poor",
+    0.8
+   ]
+  ],
+  "C2c_floorfix_meets_floor_count": "29 of 30",
+  "C2d_learned_allowance_meets_floor_count": "29 of 30",
+  "C2e_floorfix_half_source_worst_miss_rate": 0.012,
+  "C2f_learned_allowance_half_source_worst_miss_rate": 0.012,
+  "C4_sensitivity_gain_from_weights_by_year": {
+   "2016": 0.0089,
+   "2018": 0.0046,
+   "2020": 0.0234,
+   "2022": 0.0163,
+   "2024": 0.0049
+  },
+  "domain_auc_by_year": {
+   "2016": 0.551,
+   "2017": 0.531,
+   "2018": 0.572,
+   "2019": 0.572,
+   "2020": 0.619,
+   "2021": 0.622,
+   "2022": 0.647,
+   "2023": 0.66,
+   "2024": 0.677
+  },
+  "specificity_below_reference_mean": {
+   "P5_floorfix": 0.0118,
+   "P6_floorfix_learned_gamma": 0.0118
+  },
+  "sensitivity_above_floor_mean": {
+   "P5_floorfix": 0.0131,
+   "P6_floorfix_learned_gamma": 0.0131
+  }
+ },
+ "gamma_learned": [
+  {
+   "target_year": 2016,
+   "floor": 0.75,
+   "gamma_learned": 1.0,
+   "years_used": ""
+  },
+  {
+   "target_year": 2016,
+   "floor": 0.8,
+   "gamma_learned": 1.0,
+   "years_used": ""
+  },
+  {
+   "target_year": 2018,
+   "floor": 0.75,
+   "gamma_learned": 1.0,
+   "years_used": "2016,2017"
+  },
+  {
+   "target_year": 2018,
+   "floor": 0.8,
+   "gamma_learned": 1.0,
+   "years_used": "2016,2017"
+  },
+  {
+   "target_year": 2020,
+   "floor": 0.75,
+   "gamma_learned": 1.0,
+   "years_used": "2016,2017,2018,2019"
+  },
+  {
+   "target_year": 2020,
+   "floor": 0.8,
+   "gamma_learned": 1.0,
+   "years_used": "2016,2017,2018,2019"
+  },
+  {
+   "target_year": 2022,
+   "floor": 0.75,
+   "gamma_learned": 1.0,
+   "years_used": "2016,2017,2018,2019,2020,2021"
+  },
+  {
+   "target_year": 2022,
+   "floor": 0.8,
+   "gamma_learned": 1.0,
+   "years_used": "2016,2017,2018,2019,2020,2021"
+  },
+  {
+   "target_year": 2024,
+   "floor": 0.75,
+   "gamma_learned": 1.0,
+   "years_used": "2016,2017,2018,2019,2020,2021,2022,2023"
+  },
+  {
+   "target_year": 2024,
+   "floor": 0.8,
+   "gamma_learned": 1.0,
+   "years_used": "2016,2017,2018,2019,2020,2021,2022,2023"
+  }
+ ],
+ "weights": [
+  {
+   "year": 2016,
+   "domain_auc": 0.5512360581408337,
+   "cap": 4.235794280192832,
+   "n_capped": 51,
+   "ess": 44328.68716399959,
+   "n_source": 50736,
+   "n_target": 352588,
+   "ess_cases": 4361.59090839932,
+   "n_cases_source": 4779,
+   "prevalence_target": 0.09256128966385696
+  },
+  {
+   "year": 2017,
+   "domain_auc": 0.5309117424839693,
+   "cap": 3.0022804643232774,
+   "n_capped": 51,
+   "ess": 47072.802777841454,
+   "n_source": 50736,
+   "n_target": 275854,
+   "ess_cases": 4408.625163070133,
+   "n_cases_source": 4779,
+   "prevalence_target": 0.09169343203288696
+  },
+  {
+   "year": 2018,
+   "domain_auc": 0.5715478682132344,
+   "cap": 5.047912149099228,
+   "n_capped": 51,
+   "ess": 42152.155883110005,
+   "n_source": 50736,
+   "n_target": 314049,
+   "ess_cases": 4258.189616339433,
+   "n_cases_source": 4779,
+   "prevalence_target": 0.09114501240252318
+  },
+  {
+   "year": 2019,
+   "domain_auc": 0.5717652161023073,
+   "cap": 3.937369865479189,
+   "n_capped": 51,
+   "ess": 44049.32995844107,
+   "n_source": 50736,
+   "n_target": 243317,
+   "ess_cases": 4189.184625360768,
+   "n_cases_source": 4779,
+   "prevalence_target": 0.09245552098702516
+  },
+  {
+   "year": 2020,
+   "domain_auc": 0.6192468100395512,
+   "cap": 6.518842481071813,
+   "n_capped": 51,
+   "ess": 37031.77637873441,
+   "n_source": 50736,
+   "n_target": 276211,
+   "ess_cases": 3961.1184261505937,
+   "n_cases_source": 4779,
+   "prevalence_target": 0.08498575364485846
+  },
+  {
+   "year": 2021,
+   "domain_auc": 0.6223118457965415,
+   "cap": 5.036431398196806,
+   "n_capped": 51,
+   "ess": 38779.37497130311,
+   "n_source": 50736,
+   "n_target": 236378,
+   "ess_cases": 3717.7650524518112,
+   "n_cases_source": 4779,
+   "prevalence_target": 0.08654781747878398
+  },
+  {
+   "year": 2022,
+   "domain_auc": 0.6465720808860245,
+   "cap": 7.574037842395784,
+   "n_capped": 51,
+   "ess": 34015.22294332473,
+   "n_source": 50736,
+   "n_target": 286769,
+   "ess_cases": 3542.6556379277686,
+   "n_cases_source": 4779,
+   "prevalence_target": 0.08948317286736014
+  },
+  {
+   "year": 2023,
+   "domain_auc": 0.6602539686645905,
+   "cap": 6.904262180392007,
+   "n_capped": 51,
+   "ess": 33455.47618032976,
+   "n_source": 50736,
+   "n_target": 261589,
+   "ess_cases": 3220.7407866290473,
+   "n_cases_source": 4779,
+   "prevalence_target": 0.08883018781370776
+  },
+  {
+   "year": 2024,
+   "domain_auc": 0.6770862142594344,
+   "cap": 9.613749423987276,
+   "n_capped": 51,
+   "ess": 29867.9131938536,
+   "n_source": 50736,
+   "n_target": 305632,
+   "ess_cases": 3061.366868036133,
+   "n_cases_source": 4779,
+   "prevalence_target": 0.09303672390325621
+  }
+ ],
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.6.0",
+  "tensorflow": "2.21.0",
+  "cpu_count": 2
+ }
+}
