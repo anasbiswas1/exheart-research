@@ -1,0 +1,98 @@
+{
+ "C2a_fixed_threshold_below_own_source_level_count": "14 of 15",
+ "C2a_own_source_level_by_model": {
+  "2015": 0.7824,
+  "2017": 0.7598,
+  "2019": 0.7666,
+  "2021": 0.7436,
+  "2023": 0.7618
+ },
+ "C2a_fixed_threshold_target_sensitivity_range": [
+  0.4882,
+  0.7662
+ ],
+ "C2b_floorfix_or_learned_allowance_meets_floor_in_every_target": false,
+ "C2b_failures": [
+  [
+   2018,
+   "median",
+   0.75
+  ],
+  [
+   2018,
+   "median",
+   0.8
+  ],
+  [
+   2018,
+   "multiple",
+   0.75
+  ],
+  [
+   2018,
+   "multiple",
+   0.8
+  ],
+  [
+   2018,
+   "poor",
+   0.75
+  ]
+ ],
+ "C2c_floorfix_meets_floor_count": "22 of 30",
+ "C2d_learned_allowance_meets_floor_count": "25 of 30",
+ "floor_met_count_by_policy": {
+  "P0_fixed": "2 of 30",
+  "P1_alignment": "0 of 30",
+  "P2_unweighted": "14 of 30",
+  "P3_weighted_point": "3 of 30",
+  "P4_weighted_conformal": "4 of 30",
+  "P5_floorfix": "22 of 30",
+  "P5_floorfix_single": "13 of 30",
+  "P6_floorfix_learned_gamma": "25 of 30",
+  "R_reference_with_labels": "30 of 30"
+ },
+ "C2e_floorfix_half_source_worst_miss_rate": 0.378,
+ "C2f_learned_allowance_half_source_worst_miss_rate": 0.378,
+ "C4_sensitivity_gain_from_weights_by_pair": {
+  "2015\u21922016": 0.0089,
+  "2017\u21922018": 0.0042,
+  "2019\u21922020": 0.0341,
+  "2021\u21922022": 0.0004,
+  "2023\u21922024": 0.0061
+ },
+ "gamma_needed_max": 1.05,
+ "domain_auc_retrained_pairs": {
+  "2015\u21922016": 0.551,
+  "2017\u21922018": 0.539,
+  "2019\u21922020": 0.581,
+  "2021\u21922022": 0.547,
+  "2023\u21922024": 0.533
+ },
+ "domain_auc_frozen_2015": {
+  "2016": 0.551,
+  "2018": 0.572,
+  "2020": 0.619,
+  "2022": 0.647,
+  "2024": 0.677
+ },
+ "specificity_below_reference_mean": {
+  "P5_floorfix": 0.0078,
+  "P6_floorfix_learned_gamma": 0.0173
+ },
+ "sensitivity_above_floor_mean": {
+  "P5_floorfix": 0.0084,
+  "P6_floorfix_learned_gamma": 0.0184
+ },
+ "specificity_gain_from_retraining_mean": {
+  "P5_floorfix": 0.0037,
+  "R_reference_with_labels": -0.0003
+ },
+ "specificity_gain_from_retraining_floorfix_by_year": {
+  "2016": 0.0,
+  "2018": 0.0143,
+  "2020": 0.0036,
+  "2022": -0.0051,
+  "2024": 0.0054
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "reproduction_gate_passed": true,
+ "notebook21_check": {
+  "weight_free_policies_identical": true,
+  "max_abs_sensitivity_difference_all_policies": 0.0
+ },
+ "models": [
+  {
+   "source_year": 2015,
+   "model": "frozen notebook-07 stack",
+   "n_features": 21,
+   "n_rows": 253680,
+   "n_train": 202944,
+   "n_test": 50736,
+   "prevalence": 0.09418558814254178,
+   "auc": 0.8501870679326171,
+   "auprc": 0.3707199432394258,
+   "brier": 0.0706671980706327,
+   "sensitivity_at_threshold": 0.782381251307805,
+   "specificity_at_threshold": 0.7633875144156494,
+   "minutes_to_train": NaN
+  },
+  {
+   "source_year": 2017,
+   "model": "notebook-07 construction, retrained",
+   "n_features": 21,
+   "n_rows": 275854,
+   "n_train": 220683,
+   "n_test": 55171,
+   "prevalence": 0.09169343203288696,
+   "auc": 0.8551362875603006,
+   "auprc": 0.3746686965405031,
+   "brier": 0.06845177706422312,
+   "sensitivity_at_threshold": 0.7598339592804902,
+   "specificity_at_threshold": 0.787176724137931,
+   "minutes_to_train": 7.206870992978414
+  },
+  {
+   "source_year": 2019,
+   "model": "notebook-07 construction, retrained",
+   "n_features": 21,
+   "n_rows": 243317,
+   "n_train": 194653,
+   "n_test": 48664,
+   "prevalence": 0.09245552098702516,
+   "auc": 0.8474749977145001,
+   "auprc": 0.3704205789873637,
+   "brier": 0.06973789020113905,
+   "sensitivity_at_threshold": 0.76661480328962,
+   "specificity_at_threshold": 0.7691837427827465,
+   "minutes_to_train": 6.574747252464294
+  },
+  {
+   "source_year": 2021,
+   "model": "notebook-07 construction, retrained",
+   "n_features": 21,
+   "n_rows": 236378,
+   "n_train": 189102,
+   "n_test": 47276,
+   "prevalence": 0.08654781747878398,
+   "auc": 0.8442534720147247,
+   "auprc": 0.35267489289335746,
+   "brier": 0.06669894597895774,
+   "sensitivity_at_threshold": 0.7436461388074291,
+   "specificity_at_threshold": 0.7787143386439422,
+   "minutes_to_train": 5.983214036623637
+  },
+  {
+   "source_year": 2023,
+   "model": "notebook-07 construction, retrained",
+   "n_features": 19,
+   "n_rows": 261589,
+   "n_train": 209271,
+   "n_test": 52318,
+   "prevalence": 0.08883018781370776,
+   "auc": 0.8475855172542586,
+   "auprc": 0.3547808952291969,
+   "brier": 0.0679527486127167,
+   "sensitivity_at_threshold": 0.7617817947062621,
+   "specificity_at_threshold": 0.7718319313628831,
+   "minutes_to_train": 7.886293077468872
+  }
+ ],
+ "claims": {
+  "C2a_fixed_threshold_below_own_source_level_count": "14 of 15",
+  "C2a_own_source_level_by_model": {
+   "2015": 0.7824,
+   "2017": 0.7598,
+   "2019": 0.7666,
+   "2021": 0.7436,
+   "2023": 0.7618
+  },
+  "C2a_fixed_threshold_target_sensitivity_range": [
+   0.4882,
+   0.7662
+  ],
+  "C2b_floorfix_or_learned_allowance_meets_floor_in_every_target": false,
+  "C2b_failures": [
+   [
+    2018,
+    "median",
+    0.75
+   ],
+   [
+    2018,
+    "median",
+    0.8
+   ],
+   [
+    2018,
+    "multiple",
+    0.75
+   ],
+   [
+    2018,
+    "multiple",
+    0.8
+   ],
+   [
+    2018,
+    "poor",
+    0.75
+   ]
+  ],
+  "C2c_floorfix_meets_floor_count": "22 of 30",
+  "C2d_learned_allowance_meets_floor_count": "25 of 30",
+  "floor_met_count_by_policy": {
+   "P0_fixed": "2 of 30",
+   "P1_alignment": "0 of 30",
+   "P2_unweighted": "14 of 30",
+   "P3_weighted_point": "3 of 30",
+   "P4_weighted_conformal": "4 of 30",
+   "P5_floorfix": "22 of 30",
+   "P5_floorfix_single": "13 of 30",
+   "P6_floorfix_learned_gamma": "25 of 30",
+   "R_reference_with_labels": "30 of 30"
+  },
+  "C2e_floorfix_half_source_worst_miss_rate": 0.378,
+  "C2f_learned_allowance_half_source_worst_miss_rate": 0.378,
+  "C4_sensitivity_gain_from_weights_by_pair": {
+   "2015\u21922016": 0.0089,
+   "2017\u21922018": 0.0042,
+   "2019\u21922020": 0.0341,
+   "2021\u21922022": 0.0004,
+   "2023\u21922024": 0.0061
+  },
+  "gamma_needed_max": 1.05,
+  "domain_auc_retrained_pairs": {
+   "2015\u21922016": 0.551,
+   "2017\u21922018": 0.539,
+   "2019\u21922020": 0.581,
+   "2021\u21922022": 0.547,
+   "2023\u21922024": 0.533
+  },
+  "domain_auc_frozen_2015": {
+   "2016": 0.551,
+   "2018": 0.572,
+   "2020": 0.619,
+   "2022": 0.647,
+   "2024": 0.677
+  },
+  "specificity_below_reference_mean": {
+   "P5_floorfix": 0.0078,
+   "P6_floorfix_learned_gamma": 0.0173
+  },
+  "sensitivity_above_floor_mean": {
+   "P5_floorfix": 0.0084,
+   "P6_floorfix_learned_gamma": 0.0184
+  },
+  "specificity_gain_from_retraining_mean": {
+   "P5_floorfix": 0.0037,
+   "R_reference_with_labels": -0.0003
+  },
+  "specificity_gain_from_retraining_floorfix_by_year": {
+   "2016": 0.0,
+   "2018": 0.0143,
+   "2020": 0.0036,
+   "2022": -0.0051,
+   "2024": 0.0054
+  }
+ },
+ "gamma_learned": [
+  {
+   "target_year": 2016,
+   "floor": 0.75,
+   "gamma_learned": 1.0,
+   "pairs_used": ""
+  },
+  {
+   "target_year": 2016,
+   "floor": 0.8,
+   "gamma_learned": 1.0,
+   "pairs_used": ""
+  },
+  {
+   "target_year": 2018,
+   "floor": 0.75,
+   "gamma_learned": 1.0,
+   "pairs_used": "2015\u21922016"
+  },
+  {
+   "target_year": 2018,
+   "floor": 0.8,
+   "gamma_learned": 1.0,
+   "pairs_used": "2015\u21922016"
+  },
+  {
+   "target_year": 2020,
+   "floor": 0.75,
+   "gamma_learned": 1.05,
+   "pairs_used": "2015\u21922016;2017\u21922018"
+  },
+  {
+   "target_year": 2020,
+   "floor": 0.8,
+   "gamma_learned": 1.05,
+   "pairs_used": "2015\u21922016;2017\u21922018"
+  },
+  {
+   "target_year": 2022,
+   "floor": 0.75,
+   "gamma_learned": 1.05,
+   "pairs_used": "2015\u21922016;2017\u21922018;2019\u21922020"
+  },
+  {
+   "target_year": 2022,
+   "floor": 0.8,
+   "gamma_learned": 1.05,
+   "pairs_used": "2015\u21922016;2017\u21922018;2019\u21922020"
+  },
+  {
+   "target_year": 2024,
+   "floor": 0.75,
+   "gamma_learned": 1.05,
+   "pairs_used": "2015\u21922016;2017\u21922018;2019\u21922020;2021\u21922022"
+  },
+  {
+   "target_year": 2024,
+   "floor": 0.8,
+   "gamma_learned": 1.05,
+   "pairs_used": "2015\u21922016;2017\u21922018;2019\u21922020;2021\u21922022"
+  }
+ ],
+ "weights": [
+  {
+   "source_year": 2015,
+   "target_year": 2016,
+   "domain_auc": 0.5512360581408337,
+   "cap": 4.235794280192832,
+   "n_capped": 51,
+   "ess": 44328.68716399959,
+   "n_source": 50736,
+   "n_target": 352588,
+   "ess_cases": 4361.59090839932,
+   "n_cases_source": 4779,
+   "prevalence_target": 0.09256128966385696,
+   "n_predictors_filled": 5
+  },
+  {
+   "source_year": 2017,
+   "target_year": 2018,
+   "domain_auc": 0.5385780689432249,
+   "cap": 3.195823217508686,
+   "n_capped": 56,
+   "ess": 50672.24150855606,
+   "n_source": 55171,
+   "n_target": 314049,
+   "ess_cases": 4734.7474464527095,
+   "n_cases_source": 5059,
+   "prevalence_target": 0.09114501240252318,
+   "n_predictors_filled": 5
+  },
+  {
+   "source_year": 2019,
+   "target_year": 2020,
+   "domain_auc": 0.5811102026138418,
+   "cap": 4.049807326245414,
+   "n_capped": 49,
+   "ess": 41148.099337519314,
+   "n_source": 48664,
+   "n_target": 276211,
+   "ess_cases": 3985.0194560020104,
+   "n_cases_source": 4499,
+   "prevalence_target": 0.08498575364485846,
+   "n_predictors_filled": 5
+  },
+  {
+   "source_year": 2021,
+   "target_year": 2022,
+   "domain_auc": 0.5474267417223679,
+   "cap": 4.085702969118805,
+   "n_capped": 48,
+   "ess": 41908.58210359305,
+   "n_source": 47276,
+   "n_target": 286769,
+   "ess_cases": 3705.857794518755,
+   "n_cases_source": 4092,
+   "prevalence_target": 0.08948317286736014,
+   "n_predictors_filled": 5
+  },
+  {
+   "source_year": 2023,
+   "target_year": 2024,
+   "domain_auc": 0.5331278448621889,
+   "cap": 3.541544739332711,
+   "n_capped": 53,
+   "ess": 47711.81124127245,
+   "n_source": 52318,
+   "n_target": 305632,
+   "ess_cases": 4341.702784812093,
+   "n_cases_source": 4647,
+   "prevalence_target": 0.09303672390325621,
+   "n_predictors_filled": 3
+  }
+ ],
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.6.0",
+  "tensorflow": "2.21.0",
+  "cpu_count": 2,
+  "gpu": []
+ }
+}
