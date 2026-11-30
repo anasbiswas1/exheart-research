@@ -1,0 +1,169 @@
+{
+ "checks": {
+  "domain_auc_max_diff_nb21": 0.0,
+  "domain_auc_max_diff_nb22": 0.0,
+  "gamma_needed_equal_nb21": true,
+  "floorfix_rerun_max_sensitivity_diff": 0.0
+ },
+ "claims": {
+  "checks": {
+   "domain_auc_max_diff_nb21": 0.0,
+   "domain_auc_max_diff_nb22": 0.0,
+   "gamma_needed_equal_nb21": true,
+   "floorfix_rerun_max_sensitivity_diff": 0.0
+  },
+  "shift_map_worst_weighted_bias_080": {
+   "2017\u21922020": -2.97,
+   "2017\u21922024": -2.86,
+   "2017\u21922022": -2.75,
+   "2017\u21922018": -2.47,
+   "2016\u21922020": -2.25
+  },
+  "pairs_needing_allowance_080": [
+   "2017\u21922018 (\u0393=1.05)",
+   "2017\u21922020 (\u0393=1.05)",
+   "2019\u21922020 (\u0393=1.05)",
+   "2023\u21922024 (\u0393=1.05)"
+  ],
+  "design_effect_mean_bias_points": {
+   "even to even, 2 years": {
+    "floor_075": -0.81,
+    "floor_080": -0.73,
+    "pairs": 4,
+    "pairs_needing_allowance": 0
+   },
+   "even to odd, 1 year": {
+    "floor_075": 0.16,
+    "floor_080": 0.42,
+    "pairs": 4,
+    "pairs_needing_allowance": 0
+   },
+   "odd to even, 1 year": {
+    "floor_075": -1.41,
+    "floor_080": -1.47,
+    "pairs": 5,
+    "pairs_needing_allowance": 3
+   },
+   "odd to odd, 2 years": {
+    "floor_075": -0.49,
+    "floor_080": -0.63,
+    "pairs": 4,
+    "pairs_needing_allowance": 0
+   }
+  },
+  "largest_answer_changes_points": {
+   "Poor physical health days 2019\u21922020": 8.9,
+   "Income 2020\u21922021": 7.6,
+   "Age group 2019\u21922020": 6.6,
+   "Age group 2015\u21922016": 6.1,
+   "General health 2019\u21922020": 6.0,
+   "Age group 2020\u21922021": 5.6,
+   "Age group 2017\u21922018": 5.2,
+   "Age group 2021\u21922022": 5.2
+  },
+  "gap_2018_points": {
+   "E1: frozen 2015 model, 2015\u21922018": -1.0,
+   "E2: retrained 2017 model, 2017\u21922018": -2.47
+  },
+  "gap_2018_top_composition": {
+   "E1: frozen 2015 model, 2015\u21922018": {
+    "General health": -0.43,
+    "Income": -0.3,
+    "Stroke": -0.28,
+    "Age group": -0.24
+   },
+   "E2: retrained 2017 model, 2017\u21922018": {
+    "General health": -0.67,
+    "Diabetes": -0.39,
+    "Difficulty walking": -0.3,
+    "Stroke": -0.27
+   }
+  },
+  "variant_comparison": [
+   {
+    "experiment": "E1",
+    "variant": "floorfix_as_run",
+    "floor_met": 29,
+    "deployments": 30,
+    "worst_miss_rate": 0.012,
+    "mean_specificity_below_reference": 0.0118,
+    "mean_sensitivity_above_floor": 0.0131
+   },
+   {
+    "experiment": "E1",
+    "variant": "allowance_v1",
+    "floor_met": 29,
+    "deployments": 30,
+    "worst_miss_rate": 0.012,
+    "mean_specificity_below_reference": 0.0118,
+    "mean_sensitivity_above_floor": 0.0131
+   },
+   {
+    "experiment": "E1",
+    "variant": "allowance_v2",
+    "floor_met": 30,
+    "deployments": 30,
+    "worst_miss_rate": 0.002,
+    "mean_specificity_below_reference": 0.0203,
+    "mean_sensitivity_above_floor": 0.0221
+   },
+   {
+    "experiment": "E1",
+    "variant": "design_matched",
+    "floor_met": 28,
+    "deployments": 30,
+    "worst_miss_rate": 0.126,
+    "mean_specificity_below_reference": 0.0118,
+    "mean_sensitivity_above_floor": 0.0128
+   },
+   {
+    "experiment": "E2",
+    "variant": "floorfix_as_run",
+    "floor_met": 22,
+    "deployments": 30,
+    "worst_miss_rate": 0.378,
+    "mean_specificity_below_reference": 0.0078,
+    "mean_sensitivity_above_floor": 0.0084
+   },
+   {
+    "experiment": "E2",
+    "variant": "allowance_v1",
+    "floor_met": 25,
+    "deployments": 30,
+    "worst_miss_rate": 0.378,
+    "mean_specificity_below_reference": 0.0173,
+    "mean_sensitivity_above_floor": 0.0184
+   },
+   {
+    "experiment": "E2",
+    "variant": "allowance_v2",
+    "floor_met": 23,
+    "deployments": 30,
+    "worst_miss_rate": 0.378,
+    "mean_specificity_below_reference": 0.0128,
+    "mean_sensitivity_above_floor": 0.0131
+   },
+   {
+    "experiment": "E2",
+    "variant": "design_matched",
+    "floor_met": 29,
+    "deployments": 30,
+    "worst_miss_rate": 0.126,
+    "mean_specificity_below_reference": 0.0123,
+    "mean_sensitivity_above_floor": 0.0134
+   }
+  ],
+  "variants_passing_rule": [],
+  "selected_variant": null
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "lightgbm": "4.6.0",
+  "tensorflow": "2.21.0",
+  "cpu_count": 2
+ }
+}
