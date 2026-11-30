@@ -8,4 +8,4 @@ year,raw_rows,rows_with_outcome,rows_complete,prevalence,n_asked_predictors,not_
 2021,438693,434058,236378,0.08654781747878398,21,
 2022,445132,440111,286769,0.08948317286736014,16,HighBP;HighChol;CholCheck;Fruits;Veggies
 2023,433323,428738,261589,0.08883018781370776,19,Fruits;Veggies
-2024,457670,452464,312860,0.09298408233714761,15,HighBP;HighChol;CholCheck;Fruits;Veggies;AnyHealthcare
+2024,457670,452464,305632,0.09303672390325621,16,HighBP;HighChol;CholCheck;Fruits;Veggies

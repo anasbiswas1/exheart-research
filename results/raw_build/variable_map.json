@@ -97,11 +97,12 @@
  },
  "AnyHealthcare": {
   "candidates": [
+   "_HLTHPL2",
    "_HLTHPL1",
    "_HLTHPLN",
    "HLTHPLN1"
   ],
-  "stem_fallback": null,
+  "stem_fallback": "_HLTHPL",
   "recode": "yes1_no2"
  },
  "NoDocbcCost": {

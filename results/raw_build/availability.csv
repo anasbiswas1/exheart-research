@@ -209,7 +209,7 @@ PhysActivity,2024,_TOTINDA,listed,0.9971,True
 Fruits,2024,,,0.0,False
 Veggies,2024,,,0.0,False
 HvyAlcoholConsump,2024,_RFDRHV9,listed,0.898,True
-AnyHealthcare,2024,,,0.0,False
+AnyHealthcare,2024,_HLTHPL2,listed,0.9595,True
 NoDocbcCost,2024,MEDCOST1,listed,0.9963,True
 GenHlth,2024,GENHLTH,listed,0.9971,True
 MentHlth,2024,MENTHLTH,listed,0.9822,True

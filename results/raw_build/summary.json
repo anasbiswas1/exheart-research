@@ -16,7 +16,10 @@
     2018,
     2019,
     2020,
-    2021
+    2021,
+    2022,
+    2023,
+    2024
   ],
   "years_skipped": {},
   "not_asked_by_year": {
@@ -44,7 +47,25 @@
       "Fruits",
       "Veggies"
     ],
-    "2021": []
+    "2021": [],
+    "2022": [
+      "HighBP",
+      "HighChol",
+      "CholCheck",
+      "Fruits",
+      "Veggies"
+    ],
+    "2023": [
+      "Fruits",
+      "Veggies"
+    ],
+    "2024": [
+      "HighBP",
+      "HighChol",
+      "CholCheck",
+      "Fruits",
+      "Veggies"
+    ]
   },
   "rows_by_year": {
     "2015": {
@@ -81,6 +102,21 @@
       "raw": 438693,
       "complete": 236378,
       "prevalence": 0.08654781747878398
+    },
+    "2022": {
+      "raw": 445132,
+      "complete": 286769,
+      "prevalence": 0.08948317286736014
+    },
+    "2023": {
+      "raw": 433323,
+      "complete": 261589,
+      "prevalence": 0.08883018781370776
+    },
+    "2024": {
+      "raw": 457670,
+      "complete": 305632,
+      "prevalence": 0.09303672390325621
     }
   },
   "stem_matches": [],
@@ -112,6 +148,18 @@
     "2021": {
       "url": "https://www.cdc.gov/brfss/annual_data/2021/files/LLCP2021XPT.zip",
       "zip_sha256": "e8a6e290cdcb6bff82d8f37dff6c3f3e435d428191eb529a716cf9f5316aa621"
+    },
+    "2022": {
+      "url": "https://www.cdc.gov/brfss/annual_data/2022/files/LLCP2022XPT.zip",
+      "zip_sha256": "b6319c949b7289f8020fc903c3c2d38fe7e0b28ad703dcd81547f5cd0c0dcfeb"
+    },
+    "2023": {
+      "url": "https://www.cdc.gov/brfss/annual_data/2023/files/LLCP2023XPT.zip",
+      "zip_sha256": "d1ab80e4806a1d07bd3e40ec78c971ad9ff920f3ea5f6049780aeaa41ff31f43"
+    },
+    "2024": {
+      "url": "https://www.cdc.gov/brfss/annual_data/2024/files/LLCP2024XPT.zip",
+      "zip_sha256": "d33de91a584e866f657d29b1d5b51b5672467286ed22d021e36ee3c7b4d712a4"
     }
   },
   "valid_share_min": 0.5,
