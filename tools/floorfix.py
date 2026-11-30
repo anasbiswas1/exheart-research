@@ -14,12 +14,17 @@ Functions
   estimated ones by a factor between 1 / gamma and gamma.
 - weighted_point_threshold, weighted_conformal_threshold, selection_rate_threshold: comparison policies.
 - evaluate: sensitivity, specificity and share flagged of a threshold on a weighted population.
+- domain_probabilities, binned_weights, psw_threshold: the version with estimated weights of Park et al.
+  (2022, PAC prediction sets under covariate shift): the domain-classifier score is cut into equal-mass bins,
+  each bin gets a Clopper-Pearson interval for its weight, and the threshold uses the worst case inside the
+  intervals (upper weight for missed cases, lower weight for caught cases) with rejection sampling at the
+  largest upper weight. Here it is applied to the heart disease cases only, so it controls sensitivity.
 """
 import math
 from functools import lru_cache
 
 import numpy as np
-from scipy.stats import binom
+from scipy.stats import binom, beta as beta_dist
 from sklearn.metrics import roc_auc_score
 from sklearn.model_selection import StratifiedKFold
 from lightgbm import LGBMClassifier
@@ -33,8 +38,8 @@ def ess(w):
     return float(w.sum() ** 2 / (w ** 2).sum())
 
 
-def fit_weights(Xs, Xt, seed=42, n_folds=5, cap_quantile=0.999, model=None):
-    """Density ratio p_T / p_S at the source rows, from out-of-fold source-versus-target probabilities."""
+def domain_probabilities(Xs, Xt, seed=42, n_folds=5, model=None):
+    """Out-of-fold probabilities that a row comes from the target, for source and target rows."""
     Xs, Xt = np.asarray(Xs, float), np.asarray(Xt, float)
     Z = np.vstack([Xs, Xt])
     dom = np.r_[np.zeros(len(Xs)), np.ones(len(Xt))].astype(int)
@@ -44,13 +49,87 @@ def fit_weights(Xs, Xt, seed=42, n_folds=5, cap_quantile=0.999, model=None):
         clf = LGBMClassifier(random_state=seed + k, verbose=-1, **params)
         clf.fit(Z[tr], dom[tr])
         oof[va] = clf.predict_proba(Z[va])[:, 1]
-    p = np.clip(oof[:len(Xs)], 1e-6, 1 - 1e-6)
-    w_raw = p / (1 - p) * (len(Xs) / len(Xt))
+    oof = np.clip(oof, 1e-6, 1 - 1e-6)
+    return oof[:len(Xs)], oof[len(Xs):], float(roc_auc_score(dom, oof))
+
+
+def row_weights(p_s, n_s, n_t, cap_quantile=0.999):
+    """Density ratio p_T / p_S at each source row from its domain probability, capped at a quantile."""
+    w_raw = p_s / (1 - p_s) * (n_s / n_t)
     cap = float(np.quantile(w_raw, cap_quantile))
     w = np.minimum(w_raw, cap)
-    info = {'domain_auc': float(roc_auc_score(dom, oof)), 'cap': cap, 'n_capped': int((w_raw > cap).sum()),
-            'ess': ess(w), 'n_source': int(len(Xs)), 'n_target': int(len(Xt))}
-    return w, info
+    return w, {'cap': cap, 'n_capped': int((w_raw > cap).sum()), 'ess': ess(w)}
+
+
+def fit_weights(Xs, Xt, seed=42, n_folds=5, cap_quantile=0.999, model=None):
+    """Density ratio p_T / p_S at the source rows, from out-of-fold source-versus-target probabilities."""
+    p_s, p_t, auc = domain_probabilities(Xs, Xt, seed, n_folds, model)
+    w, info = row_weights(p_s, len(p_s), len(p_t), cap_quantile)
+    return w, {'domain_auc': auc, **info, 'n_source': int(len(p_s)), 'n_target': int(len(p_t))}
+
+
+def _cp_interval(k, n, level):
+    """Two-sided Clopper-Pearson interval for a proportion, each side at `level`."""
+    lo = 0.0 if k == 0 else float(beta_dist.ppf(level, k, n - k + 1))
+    hi = 1.0 if k == n else float(beta_dist.ppf(1 - level, k + 1, n - k))
+    return lo, hi
+
+
+def binned_weights(p_s, p_t, n_bins=10, delta_w=0.025):
+    """Bin-constant weights on equal-mass bins of the pooled domain probabilities. Returns, for every source row,
+    the point weight and the lower and upper weight from Clopper-Pearson intervals on the source and target bin
+    shares (each at delta_w / (2 n_bins), union bound), as in Park et al. (2022)."""
+    p_s, p_t = np.asarray(p_s, float), np.asarray(p_t, float)
+    edges = np.quantile(np.r_[p_s, p_t], np.linspace(0, 1, n_bins + 1))
+    edges[0], edges[-1] = -np.inf, np.inf
+    b_s = np.clip(np.searchsorted(edges, p_s, side='right') - 1, 0, n_bins - 1)
+    b_t = np.clip(np.searchsorted(edges, p_t, side='right') - 1, 0, n_bins - 1)
+    n_s, n_t = len(p_s), len(p_t)
+    level = delta_w / (2 * n_bins)
+    point, lo, hi, rows = np.zeros(n_bins), np.zeros(n_bins), np.zeros(n_bins), []
+    for j in range(n_bins):
+        cs, ct = int((b_s == j).sum()), int((b_t == j).sum())
+        s_lo, s_hi = _cp_interval(cs, n_s, level)
+        t_lo, t_hi = _cp_interval(ct, n_t, level)
+        point[j] = (ct / n_t) / max(cs / n_s, 1e-12)
+        lo[j] = t_lo / max(s_hi, 1e-12)
+        hi[j] = t_hi / max(s_lo, 1e-12) if s_lo > 0 else np.inf
+        rows.append({'bin': j, 'source_rows': cs, 'target_rows': ct, 'w_point': point[j], 'w_low': lo[j], 'w_high': hi[j]})
+    return point[b_s], lo[b_s], hi[b_s], rows
+
+
+def psw_threshold(scores_pos, w_low_pos, w_high_pos, alpha, delta_c, draws=1, seed=0):
+    """Park et al. (2022) threshold with interval weights, for a sensitivity floor. For a candidate threshold t,
+    a case below t (missed) gets its upper weight and a case at or above t its lower weight; each case is kept
+    when its uniform draw V <= weight / b, with b the largest upper weight; t is feasible when the
+    Clopper-Pearson upper bound on the kept miss rate is at most alpha, i.e. F(misses; kept, alpha) <= delta_c.
+    Thresholds are scanned upward from the lowest case score and the last one before the first infeasible one
+    is returned. With draws > 1 each draw is run at delta_c / 2 and the lower median is returned."""
+    order = np.argsort(scores_pos, kind='stable')
+    s = np.asarray(scores_pos, float)[order]
+    wl = np.asarray(w_low_pos, float)[order]
+    wh = np.asarray(w_high_pos, float)[order]
+    b = float(np.max(wh))
+    if not np.isfinite(b) or len(s) == 0:
+        return -np.inf, {'kept_mean': 0.0, 'b': b}
+    rng = np.random.default_rng(seed)
+    level = delta_c / 2 if draws > 1 else delta_c
+    taus, kept = [], []
+    for _ in range(draws):
+        V = rng.random(len(s))
+        miss_kept = (V <= wh / b).astype(int)            # kept if the case is missed (below the threshold)
+        hit_kept = (V <= wl / b).astype(int)             # kept if the case is caught
+        # threshold index j = s[j]: cases 0..j-1 are missed
+        k = np.r_[0, np.cumsum(miss_kept)][:len(s)]
+        caught = np.cumsum(hit_kept[::-1])[::-1]
+        N = k + caught
+        feasible = binom.cdf(k, N, alpha) <= level
+        bad = np.where(~feasible)[0]
+        j_star = (bad[0] - 1) if len(bad) else len(s) - 1
+        taus.append(-np.inf if j_star < 0 else float(s[j_star]))
+        kept.append(float(N[max(j_star, 0)]))
+    taus = np.sort(taus)
+    return float(taus[math.ceil(draws / 2) - 1]), {'kept_mean': float(np.mean(kept)), 'b': b}
 
 
 @lru_cache(maxsize=None)

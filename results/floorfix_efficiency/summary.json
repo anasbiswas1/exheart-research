@@ -1,0 +1,101 @@
+{
+ "unit_tests": {
+  "rank_k_matches_definition": true,
+  "allowance_monotone": true,
+  "no_shift_miss_rate": 0.045,
+  "covariate_shift_miss_rate": 0.0,
+  "unweighted_under_downward_shift_miss_rate": 1.0,
+  "outcome_change_gamma1.5_miss_rate_by_gamma_used": {
+   "1.0": 1.0,
+   "1.25": 0.018,
+   "1.5": 0.0,
+   "2.0": 0.0
+  },
+  "conformal_mean_sensitivity": 0.7503019986059689,
+  "helpers_ok": true,
+  "seconds": 5.6
+ },
+ "unit_tests_binned": {
+  "unit_weights_same_threshold_share": 1.0,
+  "smooth_shift": {
+   "interval_single": {
+    "miss_rate": 0.0,
+    "mean_sensitivity": 0.8506374439741469
+   },
+   "interval_median20": {
+    "miss_rate": 0.0,
+    "mean_sensitivity": 0.8622551031920205
+   },
+   "point_single": {
+    "miss_rate": 0.032,
+    "mean_sensitivity": 0.7868991146060559
+   },
+   "current_rows_median20": {
+    "miss_rate": 0.0,
+    "mean_sensitivity": 0.8087182597411927
+   }
+  },
+  "seconds": 29.4
+ },
+ "reproduction_gate_passed": true,
+ "reproduction_of_notebook20": {
+  "rows_compared": 30000,
+  "max_abs_threshold_diff": 4.155691019080976e-08,
+  "share_identical": 0.8048333333333333
+ },
+ "selection": {
+  "rule": "highest mean specificity among versions not significantly above 5% misses in every setting without outcome change",
+  "chosen": "V0_rows_median20",
+  "table": [
+   {
+    "variant": "V0_rows_median20",
+    "valid_in_every_setting": true,
+    "worst_miss_rate": 0.001,
+    "mean_specificity": 0.6995324302815821,
+    "mean_kept_cases": 185.44468333333333
+   },
+   {
+    "variant": "V1_bins_point_single",
+    "valid_in_every_setting": false,
+    "worst_miss_rate": 0.536,
+    "mean_specificity": 0.7655524718288277,
+    "mean_kept_cases": 487.2232222222222
+   },
+   {
+    "variant": "V1_bins_point_median20",
+    "valid_in_every_setting": false,
+    "worst_miss_rate": 0.318,
+    "mean_specificity": 0.7583413168690214,
+    "mean_kept_cases": 487.3294277777778
+   },
+   {
+    "variant": "V2_bins_interval_single",
+    "valid_in_every_setting": true,
+    "worst_miss_rate": 0.004,
+    "mean_specificity": 0.696159099058095,
+    "mean_kept_cases": 365.2843888888889
+   },
+   {
+    "variant": "V2_bins_interval_median20",
+    "valid_in_every_setting": true,
+    "worst_miss_rate": 0.0,
+    "mean_specificity": 0.686143562343636,
+    "mean_kept_cases": 364.80091111111113
+   }
+  ],
+  "specificity_gain_over_V0": 0.0,
+  "allowance_V1_floor_holds_when_gamma_used_ge_gamma_true": true,
+  "allowance_V1_worst_miss_rate": 0.016
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.6.0",
+  "tensorflow": "2.21.0",
+  "cpu_count": 2
+ }
+}

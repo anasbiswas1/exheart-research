@@ -1,0 +1,22 @@
+{
+ "unit_weights_same_threshold_share": 1.0,
+ "smooth_shift": {
+  "interval_single": {
+   "miss_rate": 0.0,
+   "mean_sensitivity": 0.8506374439741469
+  },
+  "interval_median20": {
+   "miss_rate": 0.0,
+   "mean_sensitivity": 0.8622551031920205
+  },
+  "point_single": {
+   "miss_rate": 0.032,
+   "mean_sensitivity": 0.7868991146060559
+  },
+  "current_rows_median20": {
+   "miss_rate": 0.0,
+   "mean_sensitivity": 0.8087182597411927
+  }
+ },
+ "seconds": 29.4
+}

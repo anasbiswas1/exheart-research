@@ -1,0 +1,44 @@
+{
+ "rule": "highest mean specificity among versions not significantly above 5% misses in every setting without outcome change",
+ "chosen": "V0_rows_median20",
+ "table": [
+  {
+   "variant": "V0_rows_median20",
+   "valid_in_every_setting": true,
+   "worst_miss_rate": 0.001,
+   "mean_specificity": 0.6995324302815821,
+   "mean_kept_cases": 185.44468333333333
+  },
+  {
+   "variant": "V1_bins_point_single",
+   "valid_in_every_setting": false,
+   "worst_miss_rate": 0.536,
+   "mean_specificity": 0.7655524718288277,
+   "mean_kept_cases": 487.2232222222222
+  },
+  {
+   "variant": "V1_bins_point_median20",
+   "valid_in_every_setting": false,
+   "worst_miss_rate": 0.318,
+   "mean_specificity": 0.7583413168690214,
+   "mean_kept_cases": 487.3294277777778
+  },
+  {
+   "variant": "V2_bins_interval_single",
+   "valid_in_every_setting": true,
+   "worst_miss_rate": 0.004,
+   "mean_specificity": 0.696159099058095,
+   "mean_kept_cases": 365.2843888888889
+  },
+  {
+   "variant": "V2_bins_interval_median20",
+   "valid_in_every_setting": true,
+   "worst_miss_rate": 0.0,
+   "mean_specificity": 0.686143562343636,
+   "mean_kept_cases": 364.80091111111113
+  }
+ ],
+ "specificity_gain_over_V0": 0.0,
+ "allowance_V1_floor_holds_when_gamma_used_ge_gamma_true": true,
+ "allowance_V1_worst_miss_rate": 0.016
+}
