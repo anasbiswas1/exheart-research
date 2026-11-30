@@ -1,0 +1,374 @@
+{
+  "reproduction_gate_passed": true,
+  "data_2020": "raw CDC build (notebook 18)",
+  "unavailable_2020": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "Fruits",
+    "Veggies"
+  ],
+  "n_2020": 276211,
+  "density_ratio": {
+    "domain_auc_cross_fitted": 0.6217343253692289,
+    "weight_cap_quantile_0_999": 6.4133768068818435,
+    "n_weights_capped": 51,
+    "ess_all_2015_test": 37536.16267251853,
+    "n_2015_test": 50736,
+    "ess_positives_2015_test": 4021.4528260128195,
+    "n_positives_2015_test": 4779,
+    "max_abs_smd_before": 0.172599940085382,
+    "max_abs_smd_after": 0.012555744988221257,
+    "prevalence_2015_test": 0.09419347209082309,
+    "prevalence_2015_test_reweighted": 0.08562328612802295,
+    "prevalence_2020": 0.08498575364485846,
+    "balance_ok": true
+  },
+  "deployments": {
+    "stack_median": {
+      "S0": {
+        "estimate": 0.782381251307805,
+        "ci95": [
+          0.7702810942719087,
+          0.793955563774504
+        ],
+        "share_of_total_drop": null
+      },
+      "S0w": {
+        "estimate": 0.7764595563770085,
+        "ci95": [
+          0.7633413510163536,
+          0.78956606892564
+        ],
+        "share_of_total_drop": null
+      },
+      "S1": {
+        "estimate": 0.5469763548859594,
+        "ci95": [
+          0.5316196687227237,
+          0.5602750869037738
+        ],
+        "share_of_total_drop": null
+      },
+      "S1w": {
+        "estimate": 0.5465906389372106,
+        "ci95": [
+          0.530410077956084,
+          0.5618901496935712
+        ],
+        "share_of_total_drop": null
+      },
+      "S2": {
+        "estimate": 0.5321206441168953,
+        "ci95": [
+          0.5258686011393834,
+          0.5377725294634393
+        ],
+        "share_of_total_drop": null
+      },
+      "total_drop": {
+        "estimate": 0.2502606071909097,
+        "ci95": [
+          0.23659296698388912,
+          0.2633748918171262
+        ],
+        "share_of_total_drop": null
+      },
+      "availability_first": {
+        "estimate": 0.2354048964218456,
+        "ci95": [
+          0.22357322128561039,
+          0.24751943449240094
+        ],
+        "share_of_total_drop": 0.9406390364995337
+      },
+      "covariate_second": {
+        "estimate": 0.00038571594874881043,
+        "ci95": [
+          -0.005870282223378431,
+          0.006812687489672103
+        ],
+        "share_of_total_drop": 0.0015412571442159472
+      },
+      "covariate_first": {
+        "estimate": 0.005921694930796528,
+        "ci95": [
+          3.519819717989214e-05,
+          0.01175812962206345
+        ],
+        "share_of_total_drop": 0.023662113655303334
+      },
+      "availability_second": {
+        "estimate": 0.22986891743979787,
+        "ci95": [
+          0.2172754987875444,
+          0.24313258176409397
+        ],
+        "share_of_total_drop": 0.9185181799884463
+      },
+      "availability_shapley": {
+        "estimate": 0.23263690693082173,
+        "ci95": [
+          0.2206470890235857,
+          0.2453270193313087
+        ],
+        "share_of_total_drop": 0.9295786082439901
+      },
+      "covariate_shapley": {
+        "estimate": 0.0031537054397726694,
+        "ci95": [
+          -0.0024028795730960616,
+          0.008993310412252058
+        ],
+        "share_of_total_drop": 0.012601685399759642
+      },
+      "conditional": {
+        "estimate": 0.014469994820315302,
+        "ci95": [
+          -0.002073529487925893,
+          0.031057500501315744
+        ],
+        "share_of_total_drop": 0.057819706356250306
+      }
+    },
+    "stack_multiple": {
+      "S0": {
+        "estimate": 0.782381251307805,
+        "ci95": [
+          0.7702810942719087,
+          0.793955563774504
+        ],
+        "share_of_total_drop": null
+      },
+      "S0w": {
+        "estimate": 0.7764595563770085,
+        "ci95": [
+          0.7633413510163536,
+          0.78956606892564
+        ],
+        "share_of_total_drop": null
+      },
+      "S1": {
+        "estimate": 0.7677338355304457,
+        "ci95": [
+          0.7557802275892329,
+          0.7794709210575648
+        ],
+        "share_of_total_drop": null
+      },
+      "S1w": {
+        "estimate": 0.7622656429654302,
+        "ci95": [
+          0.7486014154622507,
+          0.7756849034160599
+        ],
+        "share_of_total_drop": null
+      },
+      "S2": {
+        "estimate": 0.7362613955866064,
+        "ci95": [
+          0.730787804118745,
+          0.7419409954386107
+        ],
+        "share_of_total_drop": null
+      },
+      "total_drop": {
+        "estimate": 0.04611985572119859,
+        "ci95": [
+          0.03296942425819138,
+          0.058671619586500016
+        ],
+        "share_of_total_drop": null
+      },
+      "availability_first": {
+        "estimate": 0.014647415777359285,
+        "ci95": [
+          0.005505645498680984,
+          0.024056682862789613
+        ],
+        "share_of_total_drop": 0.31759457067483254
+      },
+      "covariate_second": {
+        "estimate": 0.005468192565015517,
+        "ci95": [
+          -0.00014422869507722252,
+          0.011308793319300646
+        ],
+        "share_of_total_drop": 0.11856482375121807
+      },
+      "covariate_first": {
+        "estimate": 0.005921694930796528,
+        "ci95": [
+          3.519819717989214e-05,
+          0.01175812962206345
+        ],
+        "share_of_total_drop": 0.12839795004117224
+      },
+      "availability_second": {
+        "estimate": 0.014193913411578274,
+        "ci95": [
+          0.004747046342651057,
+          0.02428727184198763
+        ],
+        "share_of_total_drop": 0.30776144438487835
+      },
+      "availability_shapley": {
+        "estimate": 0.01442066459446878,
+        "ci95": [
+          0.005448688842439778,
+          0.024275445987013273
+        ],
+        "share_of_total_drop": 0.3126780075298555
+      },
+      "covariate_shapley": {
+        "estimate": 0.005694943747906023,
+        "ci95": [
+          0.0001396459646477542,
+          0.011303092918214524
+        ],
+        "share_of_total_drop": 0.12348138689619516
+      },
+      "conditional": {
+        "estimate": 0.026004247378823786,
+        "ci95": [
+          0.01102782893584835,
+          0.04017802221607946
+        ],
+        "share_of_total_drop": 0.5638406055739493
+      }
+    },
+    "logistic_median": {
+      "S0": {
+        "estimate": 0.7271395689474786,
+        "ci95": [
+          0.7143986379185889,
+          0.7394757530176229
+        ],
+        "share_of_total_drop": null
+      },
+      "S0w": {
+        "estimate": 0.7257401885511583,
+        "ci95": [
+          0.7119865190514948,
+          0.739203491856871
+        ],
+        "share_of_total_drop": null
+      },
+      "S1": {
+        "estimate": 0.4337727558066541,
+        "ci95": [
+          0.41834859246164585,
+          0.4475235396345386
+        ],
+        "share_of_total_drop": null
+      },
+      "S1w": {
+        "estimate": 0.43053318954881337,
+        "ci95": [
+          0.414626484611596,
+          0.4459194137563004
+        ],
+        "share_of_total_drop": null
+      },
+      "S2": {
+        "estimate": 0.42361761949390814,
+        "ci95": [
+          0.41702107767780777,
+          0.42991888260504185
+        ],
+        "share_of_total_drop": null
+      },
+      "total_drop": {
+        "estimate": 0.3035219494535704,
+        "ci95": [
+          0.28965686290565534,
+          0.3176050839503664
+        ],
+        "share_of_total_drop": null
+      },
+      "availability_first": {
+        "estimate": 0.29336681314082447,
+        "ci95": [
+          0.2809897083058523,
+          0.30654645976205924
+        ],
+        "share_of_total_drop": 0.96654233299757
+      },
+      "covariate_second": {
+        "estimate": 0.0032395662578407203,
+        "ci95": [
+          -0.00306711947610563,
+          0.00943027133136507
+        ],
+        "share_of_total_drop": 0.010673252012491686
+      },
+      "covariate_first": {
+        "estimate": 0.00139938039632026,
+        "ci95": [
+          -0.004230073002797663,
+          0.007434380449124147
+        ],
+        "share_of_total_drop": 0.00461047511996928
+      },
+      "availability_second": {
+        "estimate": 0.2952069990023449,
+        "ci95": [
+          0.2819971972768324,
+          0.30985633221025055
+        ],
+        "share_of_total_drop": 0.9726051098900924
+      },
+      "availability_shapley": {
+        "estimate": 0.2942869060715847,
+        "ci95": [
+          0.28155496127592655,
+          0.30778418339641156
+        ],
+        "share_of_total_drop": 0.9695737214438312
+      },
+      "covariate_shapley": {
+        "estimate": 0.00231947332708049,
+        "ci95": [
+          -0.003059202915596872,
+          0.00788043636691706
+        ],
+        "share_of_total_drop": 0.007641863566230483
+      },
+      "conditional": {
+        "estimate": 0.006915570054905229,
+        "ci95": [
+          -0.009580526254941896,
+          0.023636176794603895
+        ],
+        "share_of_total_drop": 0.022784414989938315
+      }
+    }
+  },
+  "availability_shapley_stack": [
+    {
+      "feature": "HighChol",
+      "shapley_stack": 0.136691776522285,
+      "share_stack": 0.5806666666666667
+    },
+    {
+      "feature": "HighBP",
+      "shapley_stack": 0.10256678524098488,
+      "share_stack": 0.43570370370370376
+    },
+    {
+      "feature": "Fruits",
+      "shapley_stack": -0.0009939317848922454,
+      "share_stack": -0.004222222222222258
+    },
+    {
+      "feature": "CholCheck",
+      "shapley_stack": -0.0013949919787961192,
+      "share_stack": -0.005925925925925914
+    },
+    {
+      "feature": "Veggies",
+      "shapley_stack": -0.001464741577735923,
+      "share_stack": -0.0062222222222222
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "domain_auc_cross_fitted": 0.6217343253692289,
+  "weight_cap_quantile_0_999": 6.4133768068818435,
+  "n_weights_capped": 51,
+  "ess_all_2015_test": 37536.16267251853,
+  "n_2015_test": 50736,
+  "ess_positives_2015_test": 4021.4528260128195,
+  "n_positives_2015_test": 4779,
+  "max_abs_smd_before": 0.172599940085382,
+  "max_abs_smd_after": 0.012555744988221257,
+  "prevalence_2015_test": 0.09419347209082309,
+  "prevalence_2015_test_reweighted": 0.08562328612802295,
+  "prevalence_2020": 0.08498575364485846,
+  "balance_ok": true
+}
