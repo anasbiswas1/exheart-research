@@ -1,0 +1,21 @@
+model,floor,policy,draws,misses,mean_sensitivity,miss_rate
+Frozen 2015 model,0.75,P2_unweighted,500,0,0.7680663971057672,0.0
+Frozen 2015 model,0.75,P3_weighted_point,500,499,0.7360450095765056,0.998
+Frozen 2015 model,0.75,P4_weighted_conformal,500,495,0.7377305809746755,0.99
+Frozen 2015 model,0.75,P5_floorfix,500,0,0.777882102575016,0.0
+Frozen 2015 model,0.75,P6_floorfix_allowance,500,0,0.7950689508406045,0.0
+Frozen 2015 model,0.8,P2_unweighted,500,1,0.8164855288359225,0.002
+Frozen 2015 model,0.8,P3_weighted_point,500,500,0.7778343264524367,1.0
+Frozen 2015 model,0.8,P4_weighted_conformal,500,498,0.7803599702064269,0.996
+Frozen 2015 model,0.8,P5_floorfix,500,0,0.8272884656309853,0.0
+Frozen 2015 model,0.8,P6_floorfix_allowance,500,0,0.8409961693977442,0.0
+Model trained on 2023,0.75,P2_unweighted,500,9,0.7668745666715493,0.018
+Model trained on 2023,0.75,P3_weighted_point,500,489,0.7367430301254821,0.978
+Model trained on 2023,0.75,P4_weighted_conformal,500,485,0.7375157463014501,0.97
+Model trained on 2023,0.75,P5_floorfix,500,8,0.7686556320492164,0.016
+Model trained on 2023,0.75,P6_floorfix_allowance,500,0,0.7863816219911137,0.0
+Model trained on 2023,0.8,P2_unweighted,500,4,0.8153059909184122,0.008
+Model trained on 2023,0.8,P3_weighted_point,500,466,0.7901208925345442,0.932
+Model trained on 2023,0.8,P4_weighted_conformal,500,457,0.7909833504223427,0.914
+Model trained on 2023,0.8,P5_floorfix,500,3,0.8175564669693863,0.006
+Model trained on 2023,0.8,P6_floorfix_allowance,500,0,0.8322041892485719,0.0

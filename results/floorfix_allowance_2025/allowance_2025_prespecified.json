@@ -1,0 +1,8 @@
+{
+ "year": 2025,
+ "gamma_by_floor": {
+  "0.75": 1.05,
+  "0.8": 1.05
+ },
+ "rule": "largest allowance needed by any pair of survey years 2015-2024 in notebook 22b"
+}

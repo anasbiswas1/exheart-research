@@ -1,0 +1,5 @@
+experiment,variant,floor_met,deployments,worst_miss_rate,mean_specificity_below_reference,mean_sensitivity_above_floor
+E1,floorfix_as_run,29,30,0.012,0.011784884813156926,0.013140154327568066
+E1,allowance_other_years,30,30,0.0,0.02582983331808281,0.02803087092557159
+E2,floorfix_as_run,22,30,0.378,0.007837218497552867,0.008429266851621823
+E2,allowance_other_years,30,30,0.004,0.02314933001855751,0.024785653167286446

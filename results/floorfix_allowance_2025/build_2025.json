@@ -1,0 +1,8 @@
+{
+ "year": 2025,
+ "raw_rows": 356158,
+ "rows_with_outcome": 352145,
+ "rows_complete_21": 201093,
+ "prevalence_complete_21": 0.09346919087188514,
+ "zip_sha256": "d26a8b391aa2966b58dc2a3ffddf8da050e9f38eb143d0f5ca7b3d21ece08f98"
+}

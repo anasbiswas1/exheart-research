@@ -1,0 +1,155 @@
+{
+ "checks": {
+  "floorfix_rerun_max_sensitivity_diff": 0.0,
+  "reproduction_gate_2015": {
+   "labels_2015_identical": true,
+   "max_abs_prob_diff_2015": 1.2061323956258363e-07,
+   "passed": true
+  }
+ },
+ "part1_allowance_other_years": [
+  {
+   "target_year": 2016,
+   "floor": 0.75,
+   "gamma_other_years": 1.05,
+   "pairs_used": 36
+  },
+  {
+   "target_year": 2016,
+   "floor": 0.8,
+   "gamma_other_years": 1.05,
+   "pairs_used": 36
+  },
+  {
+   "target_year": 2018,
+   "floor": 0.75,
+   "gamma_other_years": 1.05,
+   "pairs_used": 36
+  },
+  {
+   "target_year": 2018,
+   "floor": 0.8,
+   "gamma_other_years": 1.05,
+   "pairs_used": 36
+  },
+  {
+   "target_year": 2020,
+   "floor": 0.75,
+   "gamma_other_years": 1.05,
+   "pairs_used": 36
+  },
+  {
+   "target_year": 2020,
+   "floor": 0.8,
+   "gamma_other_years": 1.05,
+   "pairs_used": 36
+  },
+  {
+   "target_year": 2022,
+   "floor": 0.75,
+   "gamma_other_years": 1.05,
+   "pairs_used": 36
+  },
+  {
+   "target_year": 2022,
+   "floor": 0.8,
+   "gamma_other_years": 1.05,
+   "pairs_used": 36
+  },
+  {
+   "target_year": 2024,
+   "floor": 0.75,
+   "gamma_other_years": 1.05,
+   "pairs_used": 36
+  },
+  {
+   "target_year": 2024,
+   "floor": 0.8,
+   "gamma_other_years": 1.05,
+   "pairs_used": 36
+  }
+ ],
+ "part1_comparison": [
+  {
+   "experiment": "E1",
+   "variant": "floorfix_as_run",
+   "floor_met": 29,
+   "deployments": 30,
+   "worst_miss_rate": 0.012,
+   "mean_specificity_below_reference": 0.0118,
+   "mean_sensitivity_above_floor": 0.0131
+  },
+  {
+   "experiment": "E1",
+   "variant": "allowance_other_years",
+   "floor_met": 30,
+   "deployments": 30,
+   "worst_miss_rate": 0.0,
+   "mean_specificity_below_reference": 0.0258,
+   "mean_sensitivity_above_floor": 0.028
+  },
+  {
+   "experiment": "E2",
+   "variant": "floorfix_as_run",
+   "floor_met": 22,
+   "deployments": 30,
+   "worst_miss_rate": 0.378,
+   "mean_specificity_below_reference": 0.0078,
+   "mean_sensitivity_above_floor": 0.0084
+  },
+  {
+   "experiment": "E2",
+   "variant": "allowance_other_years",
+   "floor_met": 30,
+   "deployments": 30,
+   "worst_miss_rate": 0.004,
+   "mean_specificity_below_reference": 0.0231,
+   "mean_sensitivity_above_floor": 0.0248
+  }
+ ],
+ "part1_passes_rule": true,
+ "part2_build_2025": {
+  "year": 2025,
+  "raw_rows": 356158,
+  "rows_with_outcome": 352145,
+  "rows_complete_21": 201093,
+  "prevalence_complete_21": 0.09346919087188514,
+  "zip_sha256": "d26a8b391aa2966b58dc2a3ffddf8da050e9f38eb143d0f5ca7b3d21ece08f98"
+ },
+ "part2_allowance_2025": {
+  "0.75": 1.05,
+  "0.8": 1.05
+ },
+ "part2_domain_auc": {
+  "Frozen 2015 model": 0.69,
+  "Model trained on 2023": 0.53
+ },
+ "part2_floor_met_by_policy": {
+  "P0_fixed": "2 of 4",
+  "P1_alignment": "0 of 4",
+  "P2_unweighted": "4 of 4",
+  "P3_weighted_point": "0 of 4",
+  "P4_weighted_conformal": "0 of 4",
+  "P5_floorfix": "4 of 4",
+  "P6_floorfix_allowance": "4 of 4",
+  "R_reference_with_labels": "4 of 4"
+ },
+ "part2_allowance_worst_miss_rate": 0.0,
+ "part2_floorfix_gamma1_worst_miss_rate": 0.016,
+ "part2_allowance_specificity_below_reference": {
+  "Frozen 2015 model, floor 0.75": 0.0207,
+  "Frozen 2015 model, floor 0.80": 0.0199,
+  "Model trained on 2023, floor 0.75": 0.0214,
+  "Model trained on 2023, floor 0.80": 0.0212
+ },
+ "part2_fixed_threshold_vs_own_level": {
+  "Frozen 2015 model": {
+   "own_source_level": 0.7824,
+   "sensitivity_2025": 0.7837
+  },
+  "Model trained on 2023": {
+   "own_source_level": 0.7618,
+   "sensitivity_2025": 0.7638
+  }
+ }
+}
