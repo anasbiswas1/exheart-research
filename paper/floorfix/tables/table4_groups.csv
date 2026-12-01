@@ -1,0 +1,11 @@
+Threshold,Group,Floor met,"Worst miss rate, 500 samples",Mean sensitivity,Mean specificity,Specificity below the labels threshold (points)
+One threshold for everyone,Women,0 of 64,100.0%,0.729,0.778,-3.8
+One threshold for everyone,Men,64 of 64,0.0%,0.849,0.662,7.4
+One threshold for everyone,Ages 18 to 44,0 of 64,100.0%,0.268,0.977,-31.5
+One threshold for everyone,Ages 45 to 64,0 of 64,100.0%,0.669,0.786,-10.1
+One threshold for everyone,Ages 65 or over,64 of 64,0.0%,0.894,0.392,18.4
+A threshold for each group,Women,64 of 64,0.0%,0.808,0.708,3.2
+A threshold for each group,Men,64 of 64,0.0%,0.818,0.696,4.0
+A threshold for each group,Ages 18 to 44,64 of 64,0.2%,0.896,0.409,25.3
+A threshold for each group,Ages 45 to 64,64 of 64,0.0%,0.826,0.615,7.1
+A threshold for each group,Ages 65 or over,64 of 64,0.0%,0.816,0.522,5.4

@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Known-answer test on 2015 rows (median fill-in): share of repeats in which sensitivity fell below the 0.80 floor (1,000 repeats without a change in the outcome link, 500 with one)}
+\label{tab:s1}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Threshold rule & No population shift, true $\Gamma$ 1 & Mild shift, true $\Gamma$ 1 & Mild shift, true $\Gamma$ 1.25 & Mild shift, true $\Gamma$ 1.5 & Strong shift, true $\Gamma$ 1 & Strong shift, true $\Gamma$ 1.25 & Strong shift, true $\Gamma$ 1.5 \\
+\midrule
+Weighted estimate & 59.6\% & 77.1\% & 100.0\% & 100.0\% & 48.7\% & 91.2\% & 98.4\% \\
+Weighted conformal & 50.3\% & 62.9\% & 99.2\% & 99.8\% & 15.7\% & 67.6\% & 89.4\% \\
+Rank rule without weights & 0.9\% & 100.0\% & 100.0\% & 100.0\% & 100.0\% & 100.0\% & 100.0\% \\
+FloorFix without allowance & 0.0\% & 0.0\% & 0.2\% & 4.6\% & 0.0\% & 0.0\% & 0.0\% \\
+FloorFix, allowance $\Gamma$ = 1.25 & 0.0\% & 0.0\% & 0.0\% & 0.0\% & 0.0\% & 0.0\% & 0.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,6 @@
+Threshold rule,"No population shift, true Γ 1","Mild shift, true Γ 1","Mild shift, true Γ 1.25","Mild shift, true Γ 1.5","Strong shift, true Γ 1","Strong shift, true Γ 1.25","Strong shift, true Γ 1.5"
+Weighted estimate,59.6%,77.1%,100.0%,100.0%,48.7%,91.2%,98.4%
+Weighted conformal,50.3%,62.9%,99.2%,99.8%,15.7%,67.6%,89.4%
+Rank rule without weights,0.9%,100.0%,100.0%,100.0%,100.0%,100.0%,100.0%
+FloorFix without allowance,0.0%,0.0%,0.2%,4.6%,0.0%,0.0%,0.0%
+"FloorFix, allowance Γ = 1.25",0.0%,0.0%,0.0%,0.0%,0.0%,0.0%,0.0%

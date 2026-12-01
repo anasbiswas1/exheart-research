@@ -1,0 +1,353 @@
+{
+ "survey": {
+  "years_2015_2024_records": 4410255,
+  "records_2025": 356158,
+  "complete_rows_by_year": {
+   "2015": 253680,
+   "2016": 352588,
+   "2017": 275854,
+   "2018": 314049,
+   "2019": 243317,
+   "2020": 276211,
+   "2021": 236378,
+   "2022": 286769,
+   "2023": 261589,
+   "2024": 305632,
+   "2025": 201093
+  }
+ },
+ "models_auc_range": [
+  0.8443,
+  0.8551
+ ],
+ "fixed_threshold": {
+  "own_level_2015": 0.782381251307805,
+  "E1_even_years_median_fill": [
+   0.5321,
+   0.5691
+  ],
+  "E1_even_years_multiple_imputation": [
+   0.7363,
+   0.7686
+  ],
+  "E1_even_years_least_common": [
+   0.7148,
+   0.7496
+  ],
+  "2025_frozen_model": 0.7837305809746755
+ },
+ "final_method": {
+  "E1": {
+   "floor_met": "30 of 30",
+   "worst_miss_rate": 0.0
+  },
+  "E2": {
+   "floor_met": "30 of 30",
+   "worst_miss_rate": 0.004
+  },
+  "2025": {
+   "floor_met": "4 of 4",
+   "worst_miss_rate": 0.0
+  }
+ },
+ "allowance_gamma": [
+  1.05
+ ],
+ "allowance_2025": {
+  "0.75": 1.05,
+  "0.8": 1.05
+ },
+ "shift_map": {
+  "pairs": 45,
+  "max_gamma_needed": 1.05,
+  "pairs_needing_allowance": 6
+ },
+ "domain_auc": {
+  "E1": [
+   0.5512,
+   0.6771
+  ],
+  "E2": [
+   0.5331,
+   0.5811
+  ],
+  "2025": {
+   "Frozen 2015 model": 0.69,
+   "Model trained on 2023": 0.53
+  }
+ },
+ "known_answer_test": {
+  "floorfix_worst_miss_without_outcome_change": 0.001,
+  "allowance_worst_miss_when_large_enough": 0.0
+ },
+ "mechanism_2020": {
+  "sensitivity_2015_all_questions_at_012": 0.782381251307805,
+  "sensitivity_2015_blanked_median_at_012": 0.5469763548859594,
+  "sensitivity_2020_fixed_012": 0.5321206441168953,
+  "floorfix_threshold_2020": 0.024223753127620005,
+  "sensitivity_2020_floorfix": 0.8175428133253813,
+  "gamma_2020": 1.05
+ },
+ "table3": [
+  {
+   "Deployments": "2015 model kept, 2016 to 2024",
+   "Threshold rule": "Fixed threshold 0.12",
+   "Floor met": "4 of 30",
+   "Worst miss rate, 500 samples": "\u2013",
+   "Mean specificity": "0.807",
+   "Specificity below the labels threshold (points)": "-5.9"
+  },
+  {
+   "Deployments": "2015 model kept, 2016 to 2024",
+   "Threshold rule": "Same share flagged",
+   "Floor met": "0 of 30",
+   "Worst miss rate, 500 samples": "\u2013",
+   "Mean specificity": "0.763",
+   "Specificity below the labels threshold (points)": "-1.5"
+  },
+  {
+   "Deployments": "2015 model kept, 2016 to 2024",
+   "Threshold rule": "Rank rule without weights",
+   "Floor met": "20 of 30",
+   "Worst miss rate, 500 samples": "100.0%",
+   "Mean specificity": "0.746",
+   "Specificity below the labels threshold (points)": "0.1"
+  },
+  {
+   "Deployments": "2015 model kept, 2016 to 2024",
+   "Threshold rule": "Weighted estimate",
+   "Floor met": "0 of 30",
+   "Worst miss rate, 500 samples": "100.0%",
+   "Mean specificity": "0.759",
+   "Specificity below the labels threshold (points)": "-1.2"
+  },
+  {
+   "Deployments": "2015 model kept, 2016 to 2024",
+   "Threshold rule": "Weighted conformal",
+   "Floor met": "0 of 30",
+   "Worst miss rate, 500 samples": "100.0%",
+   "Mean specificity": "0.759",
+   "Specificity below the labels threshold (points)": "-1.1"
+  },
+  {
+   "Deployments": "2015 model kept, 2016 to 2024",
+   "Threshold rule": "FloorFix without allowance",
+   "Floor met": "29 of 30",
+   "Worst miss rate, 500 samples": "1.2%",
+   "Mean specificity": "0.736",
+   "Specificity below the labels threshold (points)": "1.2"
+  },
+  {
+   "Deployments": "2015 model kept, 2016 to 2024",
+   "Threshold rule": "FloorFix",
+   "Floor met": "30 of 30",
+   "Worst miss rate, 500 samples": "0.0%",
+   "Mean specificity": "0.722",
+   "Specificity below the labels threshold (points)": "2.6"
+  },
+  {
+   "Deployments": "Retrained on the year before, 2016 to 2024",
+   "Threshold rule": "Fixed threshold 0.12",
+   "Floor met": "2 of 30",
+   "Worst miss rate, 500 samples": "\u2013",
+   "Mean specificity": "0.817",
+   "Specificity below the labels threshold (points)": "-6.9"
+  },
+  {
+   "Deployments": "Retrained on the year before, 2016 to 2024",
+   "Threshold rule": "Same share flagged",
+   "Floor met": "0 of 30",
+   "Worst miss rate, 500 samples": "\u2013",
+   "Mean specificity": "0.761",
+   "Specificity below the labels threshold (points)": "-1.3"
+  },
+  {
+   "Deployments": "Retrained on the year before, 2016 to 2024",
+   "Threshold rule": "Rank rule without weights",
+   "Floor met": "14 of 30",
+   "Worst miss rate, 500 samples": "100.0%",
+   "Mean specificity": "0.749",
+   "Specificity below the labels threshold (points)": "-0.1"
+  },
+  {
+   "Deployments": "Retrained on the year before, 2016 to 2024",
+   "Threshold rule": "Weighted estimate",
+   "Floor met": "3 of 30",
+   "Worst miss rate, 500 samples": "100.0%",
+   "Mean specificity": "0.759",
+   "Specificity below the labels threshold (points)": "-1.2"
+  },
+  {
+   "Deployments": "Retrained on the year before, 2016 to 2024",
+   "Threshold rule": "Weighted conformal",
+   "Floor met": "4 of 30",
+   "Worst miss rate, 500 samples": "100.0%",
+   "Mean specificity": "0.758",
+   "Specificity below the labels threshold (points)": "-1.1"
+  },
+  {
+   "Deployments": "Retrained on the year before, 2016 to 2024",
+   "Threshold rule": "FloorFix without allowance",
+   "Floor met": "22 of 30",
+   "Worst miss rate, 500 samples": "37.8%",
+   "Mean specificity": "0.740",
+   "Specificity below the labels threshold (points)": "0.8"
+  },
+  {
+   "Deployments": "Retrained on the year before, 2016 to 2024",
+   "Threshold rule": "FloorFix",
+   "Floor met": "30 of 30",
+   "Worst miss rate, 500 samples": "0.4%",
+   "Mean specificity": "0.724",
+   "Specificity below the labels threshold (points)": "2.3"
+  },
+  {
+   "Deployments": "New year 2025",
+   "Threshold rule": "Fixed threshold 0.12",
+   "Floor met": "2 of 4",
+   "Worst miss rate, 500 samples": "\u2013",
+   "Mean specificity": "0.745",
+   "Specificity below the labels threshold (points)": "-0.1"
+  },
+  {
+   "Deployments": "New year 2025",
+   "Threshold rule": "Same share flagged",
+   "Floor met": "0 of 4",
+   "Worst miss rate, 500 samples": "\u2013",
+   "Mean specificity": "0.763",
+   "Specificity below the labels threshold (points)": "-1.9"
+  },
+  {
+   "Deployments": "New year 2025",
+   "Threshold rule": "Rank rule without weights",
+   "Floor met": "4 of 4",
+   "Worst miss rate, 500 samples": "1.8%",
+   "Mean specificity": "0.733",
+   "Specificity below the labels threshold (points)": "1.1"
+  },
+  {
+   "Deployments": "New year 2025",
+   "Threshold rule": "Weighted estimate",
+   "Floor met": "0 of 4",
+   "Worst miss rate, 500 samples": "100.0%",
+   "Mean specificity": "0.756",
+   "Specificity below the labels threshold (points)": "-1.2"
+  },
+  {
+   "Deployments": "New year 2025",
+   "Threshold rule": "Weighted conformal",
+   "Floor met": "0 of 4",
+   "Worst miss rate, 500 samples": "99.6%",
+   "Mean specificity": "0.755",
+   "Specificity below the labels threshold (points)": "-1.1"
+  },
+  {
+   "Deployments": "New year 2025",
+   "Threshold rule": "FloorFix without allowance",
+   "Floor met": "4 of 4",
+   "Worst miss rate, 500 samples": "1.6%",
+   "Mean specificity": "0.737",
+   "Specificity below the labels threshold (points)": "0.7"
+  },
+  {
+   "Deployments": "New year 2025",
+   "Threshold rule": "FloorFix",
+   "Floor met": "4 of 4",
+   "Worst miss rate, 500 samples": "0.0%",
+   "Mean specificity": "0.723",
+   "Specificity below the labels threshold (points)": "2.1"
+  }
+ ],
+ "table4": [
+  {
+   "Threshold": "One threshold for everyone",
+   "Group": "Women",
+   "Floor met": "0 of 64",
+   "Worst miss rate, 500 samples": "100.0%",
+   "Mean sensitivity": 0.729,
+   "Mean specificity": 0.778,
+   "Specificity below the labels threshold (points)": -3.8
+  },
+  {
+   "Threshold": "One threshold for everyone",
+   "Group": "Men",
+   "Floor met": "64 of 64",
+   "Worst miss rate, 500 samples": "0.0%",
+   "Mean sensitivity": 0.849,
+   "Mean specificity": 0.662,
+   "Specificity below the labels threshold (points)": 7.4
+  },
+  {
+   "Threshold": "One threshold for everyone",
+   "Group": "Ages 18 to 44",
+   "Floor met": "0 of 64",
+   "Worst miss rate, 500 samples": "100.0%",
+   "Mean sensitivity": 0.268,
+   "Mean specificity": 0.977,
+   "Specificity below the labels threshold (points)": -31.5
+  },
+  {
+   "Threshold": "One threshold for everyone",
+   "Group": "Ages 45 to 64",
+   "Floor met": "0 of 64",
+   "Worst miss rate, 500 samples": "100.0%",
+   "Mean sensitivity": 0.669,
+   "Mean specificity": 0.786,
+   "Specificity below the labels threshold (points)": -10.1
+  },
+  {
+   "Threshold": "One threshold for everyone",
+   "Group": "Ages 65 or over",
+   "Floor met": "64 of 64",
+   "Worst miss rate, 500 samples": "0.0%",
+   "Mean sensitivity": 0.894,
+   "Mean specificity": 0.392,
+   "Specificity below the labels threshold (points)": 18.4
+  },
+  {
+   "Threshold": "A threshold for each group",
+   "Group": "Women",
+   "Floor met": "64 of 64",
+   "Worst miss rate, 500 samples": "0.0%",
+   "Mean sensitivity": 0.808,
+   "Mean specificity": 0.708,
+   "Specificity below the labels threshold (points)": 3.2
+  },
+  {
+   "Threshold": "A threshold for each group",
+   "Group": "Men",
+   "Floor met": "64 of 64",
+   "Worst miss rate, 500 samples": "0.0%",
+   "Mean sensitivity": 0.818,
+   "Mean specificity": 0.696,
+   "Specificity below the labels threshold (points)": 4.0
+  },
+  {
+   "Threshold": "A threshold for each group",
+   "Group": "Ages 18 to 44",
+   "Floor met": "64 of 64",
+   "Worst miss rate, 500 samples": "0.2%",
+   "Mean sensitivity": 0.896,
+   "Mean specificity": 0.409,
+   "Specificity below the labels threshold (points)": 25.3
+  },
+  {
+   "Threshold": "A threshold for each group",
+   "Group": "Ages 45 to 64",
+   "Floor met": "64 of 64",
+   "Worst miss rate, 500 samples": "0.0%",
+   "Mean sensitivity": 0.826,
+   "Mean specificity": 0.615,
+   "Specificity below the labels threshold (points)": 7.1
+  },
+  {
+   "Threshold": "A threshold for each group",
+   "Group": "Ages 65 or over",
+   "Floor met": "64 of 64",
+   "Worst miss rate, 500 samples": "0.0%",
+   "Mean sensitivity": 0.816,
+   "Mean specificity": 0.522,
+   "Specificity below the labels threshold (points)": 5.4
+  }
+ ]
+}
