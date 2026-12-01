@@ -1,0 +1,75 @@
+{
+ "checks": {
+  "final_method_rerun_max_sensitivity_diff": 0.0
+ },
+ "population_threshold_floor_met_by_group": {
+  "Women": "0 of 64",
+  "Men": "64 of 64",
+  "18 to 44": "0 of 64",
+  "45 to 64": "0 of 64",
+  "65 or over": "64 of 64"
+ },
+ "population_threshold_worst_miss_by_group": {
+  "Women": 1.0,
+  "Men": 0.0,
+  "18 to 44": 1.0,
+  "45 to 64": 1.0,
+  "65 or over": 0.0
+ },
+ "group_threshold_floor_met_by_group": {
+  "Women": "64 of 64",
+  "Men": "64 of 64",
+  "18 to 44": "64 of 64",
+  "45 to 64": "64 of 64",
+  "65 or over": "64 of 64"
+ },
+ "group_threshold_worst_miss_by_group": {
+  "Women": 0.0,
+  "Men": 0.0,
+  "18 to 44": 0.002,
+  "45 to 64": 0.0,
+  "65 or over": 0.0
+ },
+ "group_threshold_meets_every_floor": true,
+ "group_threshold_worst_miss_at_most_5pct": true,
+ "group_threshold_specificity_below_reference": {
+  "Women": 0.0321,
+  "Men": 0.0396,
+  "18 to 44": 0.2525,
+  "45 to 64": 0.0705,
+  "65 or over": 0.0538
+ },
+ "specificity_population_vs_group_threshold": {
+  "Women": {
+   "population": 0.7778,
+   "group": 0.7082
+  },
+  "Men": {
+   "population": 0.662,
+   "group": 0.6959
+  },
+  "18 to 44": {
+   "population": 0.977,
+   "group": 0.4091
+  },
+  "45 to 64": {
+   "population": 0.7857,
+   "group": 0.6146
+  },
+  "65 or over": {
+   "population": 0.3924,
+   "group": 0.5225
+  }
+ },
+ "flag_everyone": {
+  "deployments": 1,
+  "draws": 9418
+ },
+ "smallest_source_case_count_by_group": {
+  "18 to 44": 145,
+  "45 to 64": 1188,
+  "65 or over": 2720,
+  "Men": 2488,
+  "Women": 1604
+ }
+}

@@ -1,0 +1,641 @@
+experiment,model,target_year,fill,floor,group,policy,draws,misses,flag_everyone,miss_rate
+2025,Frozen 2015 model,2025,none,0.75,18 to 44,group_threshold,500,0,500,0.0
+2025,Frozen 2015 model,2025,none,0.75,18 to 44,population_threshold,500,500,0,1.0
+2025,Frozen 2015 model,2025,none,0.75,45 to 64,group_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.75,45 to 64,population_threshold,500,500,0,1.0
+2025,Frozen 2015 model,2025,none,0.75,65 or over,group_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.75,65 or over,population_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.75,Men,group_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.75,Men,population_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.75,Women,group_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.75,Women,population_threshold,500,500,0,1.0
+2025,Frozen 2015 model,2025,none,0.8,18 to 44,group_threshold,500,0,500,0.0
+2025,Frozen 2015 model,2025,none,0.8,18 to 44,population_threshold,500,500,0,1.0
+2025,Frozen 2015 model,2025,none,0.8,45 to 64,group_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.8,45 to 64,population_threshold,500,500,0,1.0
+2025,Frozen 2015 model,2025,none,0.8,65 or over,group_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.8,65 or over,population_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.8,Men,group_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.8,Men,population_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.8,Women,group_threshold,500,0,0,0.0
+2025,Frozen 2015 model,2025,none,0.8,Women,population_threshold,500,500,0,1.0
+2025,Model trained on 2023,2025,none,0.75,18 to 44,group_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.75,18 to 44,population_threshold,500,500,0,1.0
+2025,Model trained on 2023,2025,none,0.75,45 to 64,group_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.75,45 to 64,population_threshold,500,500,0,1.0
+2025,Model trained on 2023,2025,none,0.75,65 or over,group_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.75,65 or over,population_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.75,Men,group_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.75,Men,population_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.75,Women,group_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.75,Women,population_threshold,500,500,0,1.0
+2025,Model trained on 2023,2025,none,0.8,18 to 44,group_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.8,18 to 44,population_threshold,500,500,0,1.0
+2025,Model trained on 2023,2025,none,0.8,45 to 64,group_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.8,45 to 64,population_threshold,500,500,0,1.0
+2025,Model trained on 2023,2025,none,0.8,65 or over,group_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.8,65 or over,population_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.8,Men,group_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.8,Men,population_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.8,Women,group_threshold,500,0,0,0.0
+2025,Model trained on 2023,2025,none,0.8,Women,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,median,0.75,18 to 44,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,median,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,median,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.75,Women,population_threshold,500,438,0,0.876
+E1,Frozen 2015 model,2016,median,0.8,18 to 44,group_threshold,500,0,11,0.0
+E1,Frozen 2015 model,2016,median,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,median,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,median,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,median,0.8,Women,population_threshold,500,461,0,0.922
+E1,Frozen 2015 model,2016,multiple,0.75,18 to 44,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,multiple,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,multiple,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.75,Women,population_threshold,500,497,0,0.994
+E1,Frozen 2015 model,2016,multiple,0.8,18 to 44,group_threshold,500,0,11,0.0
+E1,Frozen 2015 model,2016,multiple,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,multiple,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,multiple,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.8,Women,population_threshold,500,487,0,0.974
+E1,Frozen 2015 model,2016,poor,0.75,18 to 44,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,poor,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,poor,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.75,Women,population_threshold,500,146,0,0.292
+E1,Frozen 2015 model,2016,poor,0.8,18 to 44,group_threshold,500,0,11,0.0
+E1,Frozen 2015 model,2016,poor,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,poor,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2016,poor,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2016,poor,0.8,Women,population_threshold,500,225,0,0.45
+E1,Frozen 2015 model,2018,median,0.75,18 to 44,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,median,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,median,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.75,Women,population_threshold,500,499,0,0.998
+E1,Frozen 2015 model,2018,median,0.8,18 to 44,group_threshold,500,0,127,0.0
+E1,Frozen 2015 model,2018,median,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,median,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,median,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,median,0.8,Women,population_threshold,500,493,0,0.986
+E1,Frozen 2015 model,2018,multiple,0.75,18 to 44,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,multiple,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,multiple,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.75,Women,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,multiple,0.8,18 to 44,group_threshold,500,0,127,0.0
+E1,Frozen 2015 model,2018,multiple,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,multiple,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,multiple,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.8,Women,population_threshold,500,499,0,0.998
+E1,Frozen 2015 model,2018,poor,0.75,18 to 44,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,poor,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,poor,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.75,Women,population_threshold,500,362,0,0.724
+E1,Frozen 2015 model,2018,poor,0.8,18 to 44,group_threshold,500,0,127,0.0
+E1,Frozen 2015 model,2018,poor,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,poor,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2018,poor,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2018,poor,0.8,Women,population_threshold,500,432,0,0.864
+E1,Frozen 2015 model,2020,median,0.75,18 to 44,group_threshold,500,0,267,0.0
+E1,Frozen 2015 model,2020,median,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,median,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,median,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.75,Women,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,median,0.8,18 to 44,group_threshold,500,0,499,0.0
+E1,Frozen 2015 model,2020,median,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,median,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,median,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,median,0.8,Women,population_threshold,500,498,0,0.996
+E1,Frozen 2015 model,2020,multiple,0.75,18 to 44,group_threshold,500,0,267,0.0
+E1,Frozen 2015 model,2020,multiple,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,multiple,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,multiple,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.75,Women,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,multiple,0.8,18 to 44,group_threshold,500,0,499,0.0
+E1,Frozen 2015 model,2020,multiple,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,multiple,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,multiple,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.8,Women,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,poor,0.75,18 to 44,group_threshold,500,0,267,0.0
+E1,Frozen 2015 model,2020,poor,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,poor,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,poor,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.75,Women,population_threshold,500,490,0,0.98
+E1,Frozen 2015 model,2020,poor,0.8,18 to 44,group_threshold,500,0,499,0.0
+E1,Frozen 2015 model,2020,poor,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,poor,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2020,poor,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2020,poor,0.8,Women,population_threshold,500,486,0,0.972
+E1,Frozen 2015 model,2022,median,0.75,18 to 44,group_threshold,500,0,385,0.0
+E1,Frozen 2015 model,2022,median,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,median,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,median,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.75,Women,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,median,0.8,18 to 44,group_threshold,500,0,500,0.0
+E1,Frozen 2015 model,2022,median,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,median,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,median,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,median,0.8,Women,population_threshold,500,498,0,0.996
+E1,Frozen 2015 model,2022,multiple,0.75,18 to 44,group_threshold,500,0,385,0.0
+E1,Frozen 2015 model,2022,multiple,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,multiple,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,multiple,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.75,Women,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,multiple,0.8,18 to 44,group_threshold,500,0,500,0.0
+E1,Frozen 2015 model,2022,multiple,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,multiple,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,multiple,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.8,Women,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,poor,0.75,18 to 44,group_threshold,500,0,385,0.0
+E1,Frozen 2015 model,2022,poor,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,poor,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,poor,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.75,Women,population_threshold,500,476,0,0.952
+E1,Frozen 2015 model,2022,poor,0.8,18 to 44,group_threshold,500,0,500,0.0
+E1,Frozen 2015 model,2022,poor,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,poor,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2022,poor,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2022,poor,0.8,Women,population_threshold,500,480,0,0.96
+E1,Frozen 2015 model,2024,median,0.75,18 to 44,group_threshold,500,0,498,0.0
+E1,Frozen 2015 model,2024,median,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,median,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,median,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.75,Women,population_threshold,500,499,0,0.998
+E1,Frozen 2015 model,2024,median,0.8,18 to 44,group_threshold,500,0,500,0.0
+E1,Frozen 2015 model,2024,median,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,median,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,median,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,median,0.8,Women,population_threshold,500,498,0,0.996
+E1,Frozen 2015 model,2024,multiple,0.75,18 to 44,group_threshold,500,0,498,0.0
+E1,Frozen 2015 model,2024,multiple,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,multiple,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,multiple,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.75,Women,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,multiple,0.8,18 to 44,group_threshold,500,0,500,0.0
+E1,Frozen 2015 model,2024,multiple,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,multiple,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,multiple,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.8,Women,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,poor,0.75,18 to 44,group_threshold,500,0,498,0.0
+E1,Frozen 2015 model,2024,poor,0.75,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,poor,0.75,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.75,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,poor,0.75,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.75,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.75,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.75,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.75,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.75,Women,population_threshold,500,463,0,0.926
+E1,Frozen 2015 model,2024,poor,0.8,18 to 44,group_threshold,500,0,500,0.0
+E1,Frozen 2015 model,2024,poor,0.8,18 to 44,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,poor,0.8,45 to 64,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.8,45 to 64,population_threshold,500,500,0,1.0
+E1,Frozen 2015 model,2024,poor,0.8,65 or over,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.8,65 or over,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.8,Men,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.8,Men,population_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.8,Women,group_threshold,500,0,0,0.0
+E1,Frozen 2015 model,2024,poor,0.8,Women,population_threshold,500,476,0,0.952
+E2,Frozen 2015 model,2016,median,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,median,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,median,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.75,Men,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.75,Men,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.75,Women,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.75,Women,population_threshold,500,438,0,0.876
+E2,Frozen 2015 model,2016,median,0.8,18 to 44,group_threshold,500,0,11,0.0
+E2,Frozen 2015 model,2016,median,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,median,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,median,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.8,Men,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.8,Men,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.8,Women,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,median,0.8,Women,population_threshold,500,461,0,0.922
+E2,Frozen 2015 model,2016,multiple,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,multiple,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,multiple,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.75,Men,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.75,Men,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.75,Women,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.75,Women,population_threshold,500,497,0,0.994
+E2,Frozen 2015 model,2016,multiple,0.8,18 to 44,group_threshold,500,0,11,0.0
+E2,Frozen 2015 model,2016,multiple,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,multiple,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,multiple,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.8,Men,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.8,Men,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.8,Women,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,multiple,0.8,Women,population_threshold,500,487,0,0.974
+E2,Frozen 2015 model,2016,poor,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,poor,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,poor,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.75,Men,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.75,Men,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.75,Women,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.75,Women,population_threshold,500,146,0,0.292
+E2,Frozen 2015 model,2016,poor,0.8,18 to 44,group_threshold,500,0,11,0.0
+E2,Frozen 2015 model,2016,poor,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,poor,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Frozen 2015 model,2016,poor,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.8,Men,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.8,Men,population_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.8,Women,group_threshold,500,0,0,0.0
+E2,Frozen 2015 model,2016,poor,0.8,Women,population_threshold,500,225,0,0.45
+E2,Model trained on 2017,2018,median,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,median,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,median,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.75,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,median,0.8,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,median,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,median,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,median,0.8,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,multiple,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,multiple,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,multiple,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.75,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,multiple,0.8,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,multiple,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,multiple,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,multiple,0.8,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,poor,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,poor,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,poor,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.75,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,poor,0.8,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,poor,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2017,2018,poor,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2017,2018,poor,0.8,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,median,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,median,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,median,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.75,Women,population_threshold,500,498,0,0.996
+E2,Model trained on 2019,2020,median,0.8,18 to 44,group_threshold,500,0,8,0.0
+E2,Model trained on 2019,2020,median,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,median,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,median,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,median,0.8,Women,population_threshold,500,447,0,0.894
+E2,Model trained on 2019,2020,multiple,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,multiple,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,multiple,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.75,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,multiple,0.8,18 to 44,group_threshold,500,0,8,0.0
+E2,Model trained on 2019,2020,multiple,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,multiple,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,multiple,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,multiple,0.8,Women,population_threshold,500,498,0,0.996
+E2,Model trained on 2019,2020,poor,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,poor,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,poor,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.75,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,poor,0.8,18 to 44,group_threshold,500,0,8,0.0
+E2,Model trained on 2019,2020,poor,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,poor,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2019,2020,poor,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2019,2020,poor,0.8,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,median,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,median,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,median,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.75,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,median,0.8,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,median,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,median,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,median,0.8,Women,population_threshold,500,481,0,0.962
+E2,Model trained on 2021,2022,multiple,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,multiple,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,multiple,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.75,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,multiple,0.8,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,multiple,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,multiple,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,multiple,0.8,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,poor,0.75,18 to 44,group_threshold,500,1,0,0.002
+E2,Model trained on 2021,2022,poor,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,poor,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,poor,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.75,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,poor,0.8,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,poor,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2021,2022,poor,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2021,2022,poor,0.8,Women,population_threshold,500,469,0,0.938
+E2,Model trained on 2023,2024,median,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,median,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,median,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.75,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,median,0.8,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,median,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,median,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,median,0.8,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,multiple,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,multiple,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,multiple,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.75,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,multiple,0.8,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,multiple,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,multiple,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,multiple,0.8,Women,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,poor,0.75,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.75,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,poor,0.75,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.75,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,poor,0.75,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.75,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.75,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.75,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.75,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.75,Women,population_threshold,500,449,0,0.898
+E2,Model trained on 2023,2024,poor,0.8,18 to 44,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.8,18 to 44,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,poor,0.8,45 to 64,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.8,45 to 64,population_threshold,500,500,0,1.0
+E2,Model trained on 2023,2024,poor,0.8,65 or over,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.8,65 or over,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.8,Men,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.8,Men,population_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.8,Women,group_threshold,500,0,0,0.0
+E2,Model trained on 2023,2024,poor,0.8,Women,population_threshold,500,482,0,0.964
