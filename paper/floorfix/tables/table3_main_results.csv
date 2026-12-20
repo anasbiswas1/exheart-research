@@ -6,13 +6,13 @@ Deployments,Threshold rule,Floor met,"Worst miss rate, 500 samples",Mean specifi
 "2015 model kept, 2016 to 2024",Weighted conformal,0 of 30,100.0%,0.759,-1.1
 "2015 model kept, 2016 to 2024",FloorFix without allowance,29 of 30,1.2%,0.736,1.2
 "2015 model kept, 2016 to 2024",FloorFix,30 of 30,0.0%,0.722,2.6
-"Retrained on the year before, 2016 to 2024",Fixed threshold 0.12,2 of 30,–,0.817,-6.9
-"Retrained on the year before, 2016 to 2024",Same share flagged,0 of 30,–,0.761,-1.3
-"Retrained on the year before, 2016 to 2024",Rank rule without weights,14 of 30,100.0%,0.749,-0.1
-"Retrained on the year before, 2016 to 2024",Weighted estimate,3 of 30,100.0%,0.759,-1.2
-"Retrained on the year before, 2016 to 2024",Weighted conformal,4 of 30,100.0%,0.758,-1.1
-"Retrained on the year before, 2016 to 2024",FloorFix without allowance,22 of 30,37.8%,0.740,0.8
-"Retrained on the year before, 2016 to 2024",FloorFix,30 of 30,0.4%,0.724,2.3
+"Retrained on the year before, 2018 to 2024",Fixed threshold 0.12,1 of 24,–,0.820,-7.3
+"Retrained on the year before, 2018 to 2024",Same share flagged,0 of 24,–,0.760,-1.3
+"Retrained on the year before, 2018 to 2024",Rank rule without weights,8 of 24,100.0%,0.750,-0.4
+"Retrained on the year before, 2018 to 2024",Weighted estimate,3 of 24,100.0%,0.760,-1.3
+"Retrained on the year before, 2018 to 2024",Weighted conformal,4 of 24,100.0%,0.760,-1.3
+"Retrained on the year before, 2018 to 2024",FloorFix without allowance,16 of 24,37.8%,0.741,0.5
+"Retrained on the year before, 2018 to 2024",FloorFix,24 of 24,0.4%,0.726,2.1
 New year 2025,Fixed threshold 0.12,2 of 4,–,0.745,-0.1
 New year 2025,Same share flagged,0 of 4,–,0.763,-1.9
 New year 2025,Rank rule without weights,4 of 4,1.8%,0.733,1.1
