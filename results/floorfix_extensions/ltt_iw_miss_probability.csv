@@ -1,0 +1,59 @@
+experiment,model,target_year,fill,floor,policy,draws,misses,miss_rate
+E1,Frozen 2015 model,2016,median,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2016,median,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2016,multiple,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2016,poor,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2016,poor,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2018,median,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2018,median,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2018,multiple,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2018,poor,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2018,poor,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2020,median,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2020,median,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2020,multiple,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2020,poor,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2020,poor,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2022,median,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2022,median,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2022,multiple,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2022,poor,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2022,poor,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2024,median,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2024,median,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2024,multiple,0.8,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2024,poor,0.75,LTT_IW_allowance,500,0,0.0
+E1,Frozen 2015 model,2024,poor,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2017,2018,median,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2017,2018,median,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2017,2018,multiple,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2017,2018,multiple,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2017,2018,poor,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2017,2018,poor,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2019,2020,median,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2019,2020,median,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2019,2020,multiple,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2019,2020,multiple,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2019,2020,poor,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2019,2020,poor,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2021,2022,median,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2021,2022,median,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2021,2022,multiple,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2021,2022,multiple,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2021,2022,poor,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2021,2022,poor,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2023,2024,median,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2023,2024,median,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2023,2024,multiple,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2023,2024,multiple,0.8,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2023,2024,poor,0.75,LTT_IW_allowance,500,0,0.0
+E2,Model trained on 2023,2024,poor,0.8,LTT_IW_allowance,500,0,0.0
+2025,Frozen 2015 model,2025,none,0.75,LTT_IW_allowance,500,0,0.0
+2025,Frozen 2015 model,2025,none,0.8,LTT_IW_allowance,500,0,0.0
+2025,Model trained on 2023,2025,none,0.75,LTT_IW_allowance,500,0,0.0
+2025,Model trained on 2023,2025,none,0.8,LTT_IW_allowance,500,0,0.0

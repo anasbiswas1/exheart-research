@@ -1,0 +1,8 @@
+state,omitted_section_window,records,complete_21,complete_16,missing_bp_chol,missing_diet,cases
+Georgia,False,2976,1668,1970,304,550,264.0
+Georgia,True,3141,130,2113,358,2939,292.0
+Oklahoma,False,2746,1385,1837,543,561,269.0
+Oklahoma,True,1371,15,932,1345,1345,139.0
+Oregon,False,3721,1958,2437,678,585,309.0
+Oregon,True,948,54,617,869,859,99.0
+other,False,337242,195883,230544,40757,51590,30315.0

@@ -1,0 +1,50 @@
+{
+ "totals": {
+  "records_with_outcome": 352145,
+  "complete_21": 201093,
+  "complete_16": 240450,
+  "complete_16_not_21": 39357,
+  "complete_16_not_21_in_omitted_windows": 3463,
+  "records_in_omitted_windows": 5460,
+  "has_sample_month": true,
+  "states_in_file": 50
+ },
+ "exploratory_16_form_deployment": {
+  "floor_0.75": {
+   "threshold": 0.028720703912791065,
+   "sensitivity": 0.810126582278481,
+   "specificity": 0.7296908698777858,
+   "flagged": 0.32537120723047125,
+   "ppv": 0.25396825396825395,
+   "sensitivity_ci95": [
+    0.7401745292099293,
+    0.8680743477098956
+   ],
+   "met_floor": true,
+   "fixed_012_sensitivity": 0.5506329113924051,
+   "fixed_012_specificity": 0.884255930984903
+  },
+  "floor_0.80": {
+   "threshold": 0.022724521778257747,
+   "sensitivity": 0.8607594936708861,
+   "specificity": 0.6951833213515457,
+   "flagged": 0.3615235635894125,
+   "ppv": 0.24285714285714285,
+   "sensitivity_ci95": [
+    0.7968092517449696,
+    0.9106362121054212
+   ],
+   "met_floor": true,
+   "fixed_012_sensitivity": 0.5506329113924051,
+   "fixed_012_specificity": 0.884255930984903
+  },
+  "rows": 1549,
+  "cases": 158,
+  "domain_auc": 0.6314535384523926,
+  "cap": 19.713062714295603,
+  "states": [
+   "Oklahoma",
+   "Oregon"
+  ]
+ }
+}

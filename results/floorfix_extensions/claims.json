@@ -1,0 +1,280 @@
+{
+ "checks": {
+  "final_method_rerun_max_sensitivity_diff": 0.0
+ },
+ "A_information_cost": {
+  "years": [
+   2015,
+   2017,
+   2019,
+   2021,
+   2025
+  ],
+  "question_sets": {
+   "All 21 questions": [],
+   "Even-year form: 16 shared questions": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "Fruits",
+    "Veggies"
+   ],
+   "16 + blood pressure": [
+    "HighChol",
+    "CholCheck",
+    "Fruits",
+    "Veggies"
+   ],
+   "16 + cholesterol and cholesterol check": [
+    "HighBP",
+    "Fruits",
+    "Veggies"
+   ],
+   "19: clinical kept, diet dropped (2023 form)": [
+    "Fruits",
+    "Veggies"
+   ],
+   "16 + fruit and vegetables": [
+    "HighBP",
+    "HighChol",
+    "CholCheck"
+   ]
+  },
+  "extra_flags_per_1000_at_floor_080_even_year_form": {
+   "2015": 20.4,
+   "2017": 17.2,
+   "2019": 19.4,
+   "2021": 19.4,
+   "2025": 17.6
+  },
+  "extra_flags_per_1000_at_floor_080_by_set_mean": {
+   "16 + blood pressure": 10.8,
+   "16 + cholesterol and cholesterol check": 6.5,
+   "16 + fruit and vegetables": 19.2,
+   "19: clinical kept, diet dropped (2023 form)": 0.1,
+   "All 21 questions": 0.0,
+   "Even-year form: 16 shared questions": 18.8
+  },
+  "sensitivity_at_fixed_012_even_year_form": {
+   "2015": 0.547,
+   "2017": 0.558,
+   "2019": 0.57,
+   "2021": 0.544,
+   "2025": 0.573
+  },
+  "auc_range_even_year_form": [
+   0.827,
+   0.839
+  ],
+  "flags_per_1000_at_floor_080_all21": {
+   "2015": 304.9,
+   "2017": 303.4,
+   "2019": 309.7,
+   "2021": 306.0,
+   "2025": 326.4
+  }
+ },
+ "B_weighted_ltt": {
+  "unit_test": {
+   "ltt_iw": {
+    "miss_rate": 0.017,
+    "mean_sensitivity": 0.8283176874005215,
+    "mean_specificity_source": 0.8207707648864617,
+    "flag_all_share": 0.0
+   },
+   "floorfix": {
+    "miss_rate": 0.0,
+    "mean_sensitivity": 0.8549624652281534,
+    "mean_specificity_source": 0.7916117360042031,
+    "flag_all_share": 0.0
+   },
+   "monte_carlo_limit": 0.06723006094011277
+  },
+  "with_allowance": {
+   "E1": {
+    "floor_met": 30,
+    "deployments": 30,
+    "mean_specificity_cost_points": 8.49,
+    "floorfix_mean_specificity_cost_points": 2.58,
+    "worst_miss_rate": 0.0,
+    "flag_all_deployments": 0
+   },
+   "E2": {
+    "floor_met": 24,
+    "deployments": 24,
+    "mean_specificity_cost_points": 9.32,
+    "floorfix_mean_specificity_cost_points": 2.1,
+    "worst_miss_rate": 0.0,
+    "flag_all_deployments": 0
+   },
+   "2025": {
+    "floor_met": 4,
+    "deployments": 4,
+    "mean_specificity_cost_points": 5.18,
+    "floorfix_mean_specificity_cost_points": 2.08,
+    "worst_miss_rate": 0.0,
+    "flag_all_deployments": 0
+   }
+  },
+  "without_allowance": {
+   "E1": {
+    "floor_met": 30,
+    "deployments": 30,
+    "mean_specificity_cost_points": 6.98,
+    "floorfix_mean_specificity_cost_points": 1.18
+   },
+   "E2": {
+    "floor_met": 24,
+    "deployments": 24,
+    "mean_specificity_cost_points": 7.87,
+    "floorfix_mean_specificity_cost_points": 0.54
+   },
+   "2025": {
+    "floor_met": 4,
+    "deployments": 4,
+    "mean_specificity_cost_points": 3.96,
+    "floorfix_mean_specificity_cost_points": 0.67
+   }
+  },
+  "specificity_difference_ltt_minus_floorfix_points": {
+   "mean": -6.26,
+   "min": -9.31,
+   "max": -0.55
+  }
+ },
+ "C_weight_cap": {
+  "clipped_case_mass_share_max": 0.0039145798891596474,
+  "cases_above_cap_max": 6,
+  "max_abs_weight_diff_refit": 0.0,
+  "measured_epsilon_floor_met": "58 of 58",
+  "measured_epsilon_specificity_change_points": [
+   -0.471,
+   0.0
+  ],
+  "stress": {
+   "measured": "58 of 58, mean specificity 0.7234",
+   "stress 0.5%": "58 of 58, mean specificity 0.7201",
+   "stress 1%": "58 of 58, mean specificity 0.7168",
+   "stress 2%": "58 of 58, mean specificity 0.7091"
+  }
+ },
+ "D_chronological_replay": {
+  "E1": {
+   "floor_met": 30,
+   "deployments": 30,
+   "gamma_by_target_year": {
+    "2016": 1.0,
+    "2018": 1.0,
+    "2020": 1.05,
+    "2022": 1.05,
+    "2024": 1.05
+   },
+   "worst_miss_rate": 0.002,
+   "misses": []
+  },
+  "E2": {
+   "floor_met": 19,
+   "deployments": 24,
+   "gamma_by_target_year": {
+    "2018": 1.0,
+    "2020": 1.05,
+    "2022": 1.05,
+    "2024": 1.05
+   },
+   "worst_miss_rate": 0.378,
+   "misses": [
+    {
+     "target_year": 2018,
+     "floor": 0.75,
+     "fill": "median",
+     "sensitivity": 0.748
+    },
+    {
+     "target_year": 2018,
+     "floor": 0.75,
+     "fill": "multiple",
+     "sensitivity": 0.748
+    },
+    {
+     "target_year": 2018,
+     "floor": 0.75,
+     "fill": "poor",
+     "sensitivity": 0.744
+    },
+    {
+     "target_year": 2018,
+     "floor": 0.8,
+     "fill": "median",
+     "sensitivity": 0.796
+    },
+    {
+     "target_year": 2018,
+     "floor": 0.8,
+     "fill": "multiple",
+     "sensitivity": 0.8
+    }
+   ]
+  }
+ },
+ "E_forms_2025": {
+  "totals": {
+   "records_with_outcome": 352145,
+   "complete_21": 201093,
+   "complete_16": 240450,
+   "complete_16_not_21": 39357,
+   "complete_16_not_21_in_omitted_windows": 3463,
+   "records_in_omitted_windows": 5460,
+   "has_sample_month": true,
+   "states_in_file": 50
+  },
+  "exploratory": {
+   "floor_0.75": {
+    "threshold": 0.028720703912791065,
+    "sensitivity": 0.810126582278481,
+    "specificity": 0.7296908698777858,
+    "flagged": 0.32537120723047125,
+    "ppv": 0.25396825396825395,
+    "sensitivity_ci95": [
+     0.7401745292099293,
+     0.8680743477098956
+    ],
+    "met_floor": true,
+    "fixed_012_sensitivity": 0.5506329113924051,
+    "fixed_012_specificity": 0.884255930984903
+   },
+   "floor_0.80": {
+    "threshold": 0.022724521778257747,
+    "sensitivity": 0.8607594936708861,
+    "specificity": 0.6951833213515457,
+    "flagged": 0.3615235635894125,
+    "ppv": 0.24285714285714285,
+    "sensitivity_ci95": [
+     0.7968092517449696,
+     0.9106362121054212
+    ],
+    "met_floor": true,
+    "fixed_012_sensitivity": 0.5506329113924051,
+    "fixed_012_specificity": 0.884255930984903
+   },
+   "rows": 1549,
+   "cases": 158,
+   "domain_auc": 0.6314535384523926,
+   "cap": 19.713062714295603,
+   "states": [
+    "Oklahoma",
+    "Oregon"
+   ]
+  }
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "lightgbm": "4.6.0",
+  "tensorflow": "2.22.0",
+  "pyreadstat": "1.3.8",
+  "cpu_count": 2
+ }
+}

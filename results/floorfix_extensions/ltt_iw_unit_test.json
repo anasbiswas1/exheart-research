@@ -1,0 +1,15 @@
+{
+ "ltt_iw": {
+  "miss_rate": 0.017,
+  "mean_sensitivity": 0.8283176874005215,
+  "mean_specificity_source": 0.8207707648864617,
+  "flag_all_share": 0.0
+ },
+ "floorfix": {
+  "miss_rate": 0.0,
+  "mean_sensitivity": 0.8549624652281534,
+  "mean_specificity_source": 0.7916117360042031,
+  "flag_all_share": 0.0
+ },
+ "monte_carlo_limit": 0.06723006094011277
+}
